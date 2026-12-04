@@ -1,3 +1,6 @@
 log.txt
 Log.txt
 /Build/
+**/bin/
+*.class
+.metadata/
