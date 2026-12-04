@@ -1,0 +1,60 @@
+{
+  "ex1_2": {
+    "statut": "valide"
+  },
+  "nginx_config": {
+    "ExposedPorts": {
+      "80/tcp": {}
+    },
+    "Env": [
+      "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+      "NGINX_VERSION=1.31.10",
+      "PKG_RELEASE=1",
+      "DYNPKG_RELEASE=1",
+      "NJS_VERSION=1.0.2",
+      "NJS_RELEASE=1",
+      "ACME_VERSION=0.4.2"
+    ],
+    "Entrypoint": [
+      "/docker-entrypoint.sh"
+    ],
+    "Cmd": [
+      "nginx",
+      "-g",
+      "daemon off;"
+    ],
+    "WorkingDir": "/",
+    "Labels": {
+      "maintainer": "NGINX Docker Maintainers <docker-maint@nginx.com>"
+    },
+    "StopSignal": "SIGQUIT"
+  },
+  "ex3_4": {
+    "statut": "valide"
+  },
+  "ex5": {
+    "statut": "valide"
+  },
+  "http_18080": "<!DOCTYPE html>\n<html lang=\"fr\">\n<head><meta charset=\"utf-8\"><title>TP Docker Hub</title></head>\n<body><h1>Bonjour depuis mon conteneur</h1><p>Page personnalisée pour le TP Docker Hub.</p></body>\n</html>\n",
+  "ex6_9": {
+    "statut": "valide"
+  },
+  "ex10_11": {
+    "statut": "valide"
+  },
+  "http_18083": "<!DOCTYPE html>\n<html lang=\"fr\">\n<head><meta charset=\"utf-8\"><title>TP Docker Hub</title></head>\n<body><h1>Bonjour depuis mon conteneur</h1><p>Page personnalisée pour le TP Docker Hub.</p></body>\n</html>\n",
+  "ex16": {
+    "statut": "attente_connexion",
+    "raison": "Aucun compte Docker Hub connecte au depart."
+  },
+  "ex19": {
+    "statut": "attente_binome",
+    "raison": "Identifiant et image du camarade non fournis."
+  },
+  "preparation_ex17": {
+    "statut": "valide"
+  },
+  "ex20": {
+    "statut": "valide"
+  }
+}
