@@ -1,0 +1,300 @@
+# Commandes et sorties du TP ; chemins locaux raccourcis.
+
+$ git --version
+git version 2.49.0.windows.1
+
+
+$ cmd.exe /d /c git --version
+git version 2.49.0.windows.1
+
+
+$ "C:\Program Files\Git\bin\bash.exe" --noprofile --norc -c "git --version"
+git version 2.49.0.windows.1
+
+
+$ git config --show-origin --get user.name
+file:C:/Users/user/.gitconfig	mohcinekh1
+
+
+$ git config --show-origin --get user.email
+file:C:/Users/user/.gitconfig	[adresse email masquee]
+
+
+$ git var GIT_EDITOR
+
+
+$ git status --short --branch
+## master
+?? .gitignore
+?? log.txt
+
+
+$ cmd.exe /d /c git init
+Initialized empty Git repository in C:/Users/user/Documents/Codex/2026-12-04/d/work/MyGitCMD/.git/
+
+
+$ git status --short --branch
+## No commits yet on master
+
+
+$ "C:\Program Files\Git\bin\bash.exe" --noprofile --norc -c "git init"
+Initialized empty Git repository in C:/Users/user/Documents/Codex/2026-12-04/d/work/MyGitMW/.git/
+
+
+$ git status --short --branch
+## No commits yet on master
+
+
+$ git check-ignore -v log.txt Build/conf.txt
+.gitignore:2:Log.txt	log.txt
+.gitignore:3:/Build/	Build/conf.txt
+
+
+$ git status --short
+?? .gitignore
+
+
+$ git add .gitignore
+
+
+$ git commit -m changed
+[master de14376] changed
+ 1 file changed, 3 insertions(+)
+ create mode 100644 .gitignore
+
+
+$ git branch firstBranch
+
+
+$ git status --short --branch
+## master
+
+
+$ git checkout firstBranch
+Switched to branch 'firstBranch'
+
+
+$ git status --short
+ M index.html
+?? Secondhtlmfile.html
+
+
+$ git add Secondhtlmfile.html index.html
+
+
+$ git commit -m "from branch"
+[firstBranch 227ffff] from branch
+ 2 files changed, 4 insertions(+)
+ create mode 100644 Secondhtlmfile.html
+
+
+$ git checkout master
+Switched to branch 'master'
+
+
+$ git show master:index.html
+
+
+$ git checkout firstBranch
+Switched to branch 'firstBranch'
+
+
+$ git show HEAD:index.html
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>HelloGit</title></head><body><h1>Hello Git !</h1><p>Modification depuis firstBranch.</p></body></html>
+
+
+$ git checkout master
+Switched to branch 'master'
+
+
+$ git merge --no-ff firstBranch -m "Merge firstBranch into master"
+Merge made by the 'ort' strategy.
+ Secondhtlmfile.html | 2 ++
+ index.html          | 2 ++
+ 2 files changed, 4 insertions(+)
+ create mode 100644 Secondhtlmfile.html
+
+
+$ git log --oneline --graph --all --decorate
+*   ad517a1 (HEAD -> master) Merge firstBranch into master
+|\
+| * 227ffff (firstBranch) from branch
+|/
+* de14376 changed
+* 8405f9b Readme file was changed
+* a22fe69 Premier commit
+
+
+$ git remote -v
+origin	https://github.com/mohcinekh1/Devops.git (fetch)
+origin	https://github.com/mohcinekh1/Devops.git (push)
+
+
+$ git rev-parse origin/master
+ad517a163892c61ae119dbd803f0befbc5161f25
+
+
+$ git add README.txt
+
+
+$ git commit -m "Update README before push"
+[master de5c555] Update README before push
+ 1 file changed, 1 insertion(+)
+
+
+$ git rev-parse origin/master
+ad517a163892c61ae119dbd803f0befbc5161f25
+
+
+$ git -c credential.interactive=false push
+To https://github.com/mohcinekh1/Devops.git
+   ad517a1..de5c555  master -> master
+
+
+$ git mv README.txt README.md
+
+
+$ git add README.md
+
+
+$ git commit -m "Rename README to Markdown"
+[master 8661df9] Rename README to Markdown
+ 1 file changed, 2 insertions(+)
+ rename README.txt => README.md (83%)
+
+
+$ git -c credential.interactive=false push
+To https://github.com/mohcinekh1/Devops.git
+   de5c555..8661df9  master -> master
+
+
+$ git clone --branch master https://github.com/mohcinekh1/Devops.git [dossier local]\HelloGit-clone
+Cloning into '[dossier local]\HelloGit-clone'...
+
+
+$ git status --short --branch
+## master...origin/master
+
+
+Modification de index.html via GitHub Contents API : ec1fdeafdbbbffa4efce42dd5aea4d4c69c4b017
+
+$ git pull --ff-only
+From https://github.com/mohcinekh1/Devops
+   8661df9..ec1fdea  master     -> origin/master
+Updating 8661df9..ec1fdea
+Fast-forward
+ index.html | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+
+$ git pull --ff-only
+Already up to date.
+
+
+$ git log -8
+commit ec1fdeafdbbbffa4efce42dd5aea4d4c69c4b017
+Author: mohcinekh1 <[adresse email masquee]>
+Date:   Fri Dec 4 10:23:53 2026 +0000
+
+    Update index.html from GitHub
+
+commit 8661df9ef9886ac43d91d371a95c8298037e0962
+Author: mohcinekh1 <[adresse email masquee]>
+Date:   Fri Dec 4 10:22:27 2026 +0000
+
+    Rename README to Markdown
+
+commit de5c555c03da2e587750be26008948d96b842a74
+Author: mohcinekh1 <[adresse email masquee]>
+Date:   Fri Dec 4 10:22:22 2026 +0000
+
+    Update README before push
+
+commit ad517a163892c61ae119dbd803f0befbc5161f25
+Merge: de14376 227ffff
+Author: mohcinekh1 <[adresse email masquee]>
+Date:   Fri Dec 4 10:20:02 2026 +0000
+
+    Merge firstBranch into master
+
+commit de14376743bccf76039d9003557a256854c582f6
+Author: mohcinekh1 <[adresse email masquee]>
+Date:   Fri Dec 4 10:20:01 2026 +0000
+
+    changed
+
+commit 227ffff3a3582f5355c6dea4aa43c579a29c4136
+Author: mohcinekh1 <[adresse email masquee]>
+Date:   Fri Dec 4 10:20:01 2026 +0000
+
+    from branch
+
+commit 8405f9bae4518e46a5128f61037a745851032953
+Author: mohcinekh1 <[adresse email masquee]>
+Date:   Fri Oct 16 10:18:08 2026 +0000
+
+    Readme file was changed
+
+commit a22fe690a31c5851027a2543302af8b5e51db8c8
+Author: mohcinekh1 <[adresse email masquee]>
+Date:   Fri Oct 16 10:13:42 2026 +0000
+
+    Premier commit
+
+
+$ git log --oneline -- index.html
+ec1fdea Update index.html from GitHub
+227ffff from branch
+a22fe69 Premier commit
+
+
+$ git log --oneline --graph --all --decorate
+* ec1fdea (HEAD -> master, origin/master, origin/HEAD) Update index.html from GitHub
+* 8661df9 Rename README to Markdown
+* de5c555 Update README before push
+*   ad517a1 Merge firstBranch into master
+|\
+| * 227ffff (origin/firstBranch, firstBranch) from branch
+|/
+* de14376 changed
+* 8405f9b Readme file was changed
+* a22fe69 Premier commit
+
+
+$ git log -1
+commit ec1fdeafdbbbffa4efce42dd5aea4d4c69c4b017
+Author: mohcinekh1 <[adresse email masquee]>
+Date:   Fri Dec 4 10:23:53 2026 +0000
+
+    Update index.html from GitHub
+
+
+$ javac --release 17 -encoding UTF-8 -d [dossier local]\HelloGit-java-classes HelloGit/src/ma/estem/git/HelloGit.java HelloGit/src/ma/estem/git/TestGit.java
+
+
+$ java -cp [dossier local]\HelloGit-java-classes ma.estem.git.HelloGit
+Hello Git !
+
+
+$ java -cp [dossier local]\HelloGit-java-classes ma.estem.git.TestGit
+Hello Git !
+
+
+$ git add .gitignore HelloGit
+
+
+$ git commit -m "TP1: ajouter le projet Java HelloGit pour Eclipse"
+[master e7aca24] TP1: ajouter le projet Java HelloGit pour Eclipse
+ 7 files changed, 45 insertions(+)
+ create mode 100644 HelloGit/.classpath
+ create mode 100644 HelloGit/.project
+ create mode 100644 HelloGit/.settings/org.eclipse.jdt.core.prefs
+ create mode 100644 HelloGit/README.md
+ create mode 100644 HelloGit/src/ma/estem/git/HelloGit.java
+ create mode 100644 HelloGit/src/ma/estem/git/TestGit.java
+
+
+$ git -c credential.interactive=false push
+To https://github.com/mohcinekh1/Devops.git
+   ec1fdea..e7aca24  master -> master

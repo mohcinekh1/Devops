@@ -4,3 +4,17 @@ Log.txt
 **/bin/
 *.class
 .metadata/
+
+# Regles communes aux trois TP
+**/log.txt
+**/Log.txt
+**/Build/
+**/node_modules/
+**/logs/
+**/.env
+**/npm-debug.log
+**/.metadata/
+**/.dockerignore.sauvegarde
+__pycache__/
+*.pyc
+desktop.ini
