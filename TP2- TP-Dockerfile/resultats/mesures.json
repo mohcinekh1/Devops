@@ -1,0 +1,57 @@
+{
+  "ex1": {
+    "statut": "valide"
+  },
+  "p1": {
+    "processus": "PID   USER     TIME  COMMAND\n    1 root      0:00 ping localhost\n    7 root      0:00 ps\n",
+    "arret_secondes": 1.723
+  },
+  "p2": {
+    "processus": "PID   USER     TIME  COMMAND\n    1 root      0:00 ping localhost\n    7 root      0:00 ps\n",
+    "arret_secondes": 1.634
+  },
+  "ex2": {
+    "statut": "valide"
+  },
+  "ex3": {
+    "statut": "valide"
+  },
+  "cache": {
+    "rebuild_lent_secondes": 17.849,
+    "rebuild_rapide_secondes": 2.78,
+    "npm_install_cache_rapide": true
+  },
+  "http_3000": "{\"message\":\"API des salles\",\"conteneur\":\"8ad12361fa64\"}",
+  "ex4": {
+    "statut": "valide"
+  },
+  "contexte": {
+    "avant": [
+      "2B 0.0s done",
+      "1.18MB 4.9s",
+      "2.45MB 8.7s done"
+    ],
+    "apres": [
+      "115B 0.0s done",
+      "100B 0.1s done"
+    ],
+    "contenu_avant": ".\n..\n.env\nDockerfile\nDockerfile.lent\nlogs\nnode_modules\npackage-lock.json\npackage.json\nserver.js\n",
+    "contenu_apres": ".\n..\nnode_modules\npackage-lock.json\npackage.json\nserver.js\n"
+  },
+  "ex5": {
+    "statut": "valide"
+  },
+  "tailles_python": {
+    "3.12": 412114330,
+    "3.12-slim": 43272757,
+    "3.12-alpine": 18062755
+  },
+  "taille_curl_gros": 49427039,
+  "taille_curl_leger": 32875616,
+  "ex6": {
+    "statut": "valide"
+  },
+  "http_18080": "<!DOCTYPE html>\n<html lang=\"fr\">\n  <head><meta charset=\"utf-8\"><title>Mon site</title></head>\n  <body><h1>Mon premier Dockerfile</h1><p>Servi par nginx dans un conteneur.</p></body>\n</html>\n",
+  "expose": "Site accessible avec -p apres retrait de EXPOSE ; metadonnees du parent toujours heritees.",
+  "http_8082": "<!DOCTYPE html>\n<html lang=\"fr\">\n  <head><meta charset=\"utf-8\"><title>Mon site</title></head>\n  <body><h1>Mon premier Dockerfile</h1><p>Servi par nginx dans un conteneur.</p></body>\n</html>\n"
+}

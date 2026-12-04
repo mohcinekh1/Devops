@@ -1,0 +1,7 @@
+Verification du 4 decembre 2026 depuis le depot HelloGit :
+
+docker build -t monsite:1.0 "TP2- TP-Dockerfile/ex1" : code 0
+docker build -t api:rapide "TP2- TP-Dockerfile/ex4" : code 0 ; npm install indique CACHED
+docker run --rm api:rapide node --check server.js : code 0
+docker run --rm api:rapide sh -c "test ! -e /app/.env && test ! -d /app/logs" : code 0
+Tous les liens Markdown locaux controles existent.

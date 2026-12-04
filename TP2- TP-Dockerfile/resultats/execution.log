@@ -1,0 +1,1695 @@
+# Commandes et sorties du TP ; chemins locaux raccourcis.
+
+$ docker build --progress=plain -t monsite:1.0 .
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 161B 0.1s done
+#1 DONE 0.2s
+
+#2 [internal] load metadata for docker.io/library/nginx:alpine
+#2 DONE 3.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.1s
+
+#4 [internal] load build context
+#4 transferring context: 262B 0.1s done
+#4 DONE 0.5s
+
+#5 [1/2] FROM docker.io/library/nginx:alpine@sha256:7fc0fb4af7bf006aeb31aea88069976060f8f0a0a86b667126742cc17f4e31ae
+#5 resolve docker.io/library/nginx:alpine@sha256:7fc0fb4af7bf006aeb31aea88069976060f8f0a0a86b667126742cc17f4e31ae 0.1s done
+#5 DONE 0.8s
+
+#5 [1/2] FROM docker.io/library/nginx:alpine@sha256:7fc0fb4af7bf006aeb31aea88069976060f8f0a0a86b667126742cc17f4e31ae
+#5 sha256:e5f8fe67c1e12b44e2c94d2a3d28ab9dc50d18231a774cb5809f9a00f1f13c7e 0B / 20.54MB 0.2s
+#5 sha256:3623869d224d7166e17864edf35efe7a597df1f3a04e68d17c745b903c00bcda 0B / 1.40kB 0.2s
+#5 sha256:e9820988621b9d4f3f959b73badb1d607f93da221e42eb4a5d30c5301f70bc60 0B / 1.21kB 0.2s
+#5 sha256:85b05bfd25bc068837a4ecb73f940ce6252369eea7cd8c3660d4d5354db76a86 0B / 404B 0.2s
+#5 sha256:3623869d224d7166e17864edf35efe7a597df1f3a04e68d17c745b903c00bcda 1.40kB / 1.40kB 0.6s done
+#5 sha256:e9820988621b9d4f3f959b73badb1d607f93da221e42eb4a5d30c5301f70bc60 1.21kB / 1.21kB 0.7s done
+#5 sha256:85b05bfd25bc068837a4ecb73f940ce6252369eea7cd8c3660d4d5354db76a86 404B / 404B 0.6s done
+#5 sha256:96001c9779a126dfde151a983697b92e22f24f24d05f8afbadcda643a98c55da 0B / 964B 0.2s
+#5 sha256:fbbe454312b97bc348f30147303ed234da7a58f6ccda9c7d390e2bbdc8ff85ea 0B / 629B 0.2s
+#5 sha256:272cbe758287982b2c7b62a27569df2d74716fdea812b4b3573dab2658c8ddbe 0B / 4.42MB 0.2s
+#5 sha256:e5f8fe67c1e12b44e2c94d2a3d28ab9dc50d18231a774cb5809f9a00f1f13c7e 1.05MB / 20.54MB 0.9s
+#5 sha256:96001c9779a126dfde151a983697b92e22f24f24d05f8afbadcda643a98c55da 964B / 964B 0.2s done
+#5 sha256:fbbe454312b97bc348f30147303ed234da7a58f6ccda9c7d390e2bbdc8ff85ea 629B / 629B 0.2s done
+#5 sha256:e5f8fe67c1e12b44e2c94d2a3d28ab9dc50d18231a774cb5809f9a00f1f13c7e 2.10MB / 20.54MB 1.1s
+#5 sha256:e5f8fe67c1e12b44e2c94d2a3d28ab9dc50d18231a774cb5809f9a00f1f13c7e 3.15MB / 20.54MB 1.2s
+#5 sha256:e5f8fe67c1e12b44e2c94d2a3d28ab9dc50d18231a774cb5809f9a00f1f13c7e 4.19MB / 20.54MB 1.5s
+#5 sha256:e5f8fe67c1e12b44e2c94d2a3d28ab9dc50d18231a774cb5809f9a00f1f13c7e 5.24MB / 20.54MB 1.7s
+#5 sha256:272cbe758287982b2c7b62a27569df2d74716fdea812b4b3573dab2658c8ddbe 1.05MB / 4.42MB 1.1s
+#5 sha256:e5f8fe67c1e12b44e2c94d2a3d28ab9dc50d18231a774cb5809f9a00f1f13c7e 6.29MB / 20.54MB 2.1s
+#5 sha256:272cbe758287982b2c7b62a27569df2d74716fdea812b4b3573dab2658c8ddbe 2.10MB / 4.42MB 1.7s
+#5 sha256:e5f8fe67c1e12b44e2c94d2a3d28ab9dc50d18231a774cb5809f9a00f1f13c7e 7.34MB / 20.54MB 2.7s
+#5 sha256:272cbe758287982b2c7b62a27569df2d74716fdea812b4b3573dab2658c8ddbe 3.15MB / 4.42MB 2.3s
+#5 sha256:e5f8fe67c1e12b44e2c94d2a3d28ab9dc50d18231a774cb5809f9a00f1f13c7e 8.39MB / 20.54MB 3.5s
+#5 sha256:272cbe758287982b2c7b62a27569df2d74716fdea812b4b3573dab2658c8ddbe 4.19MB / 4.42MB 3.2s
+#5 sha256:272cbe758287982b2c7b62a27569df2d74716fdea812b4b3573dab2658c8ddbe 4.42MB / 4.42MB 3.4s done
+#5 extracting sha256:272cbe758287982b2c7b62a27569df2d74716fdea812b4b3573dab2658c8ddbe
+#5 sha256:e5f8fe67c1e12b44e2c94d2a3d28ab9dc50d18231a774cb5809f9a00f1f13c7e 9.44MB / 20.54MB 4.7s
+#5 extracting sha256:272cbe758287982b2c7b62a27569df2d74716fdea812b4b3573dab2658c8ddbe 0.5s done
+#5 extracting sha256:fbbe454312b97bc348f30147303ed234da7a58f6ccda9c7d390e2bbdc8ff85ea 0.0s done
+#5 extracting sha256:96001c9779a126dfde151a983697b92e22f24f24d05f8afbadcda643a98c55da 0.0s done
+#5 extracting sha256:85b05bfd25bc068837a4ecb73f940ce6252369eea7cd8c3660d4d5354db76a86 0.0s done
+#5 extracting sha256:e9820988621b9d4f3f959b73badb1d607f93da221e42eb4a5d30c5301f70bc60 0.0s done
+#5 extracting sha256:3623869d224d7166e17864edf35efe7a597df1f3a04e68d17c745b903c00bcda 0.0s done
+#5 sha256:e5f8fe67c1e12b44e2c94d2a3d28ab9dc50d18231a774cb5809f9a00f1f13c7e 10.49MB / 20.54MB 5.6s
+#5 sha256:e5f8fe67c1e12b44e2c94d2a3d28ab9dc50d18231a774cb5809f9a00f1f13c7e 11.53MB / 20.54MB 6.0s
+#5 sha256:e5f8fe67c1e12b44e2c94d2a3d28ab9dc50d18231a774cb5809f9a00f1f13c7e 12.58MB / 20.54MB 6.3s
+#5 sha256:e5f8fe67c1e12b44e2c94d2a3d28ab9dc50d18231a774cb5809f9a00f1f13c7e 13.63MB / 20.54MB 6.9s
+#5 sha256:e5f8fe67c1e12b44e2c94d2a3d28ab9dc50d18231a774cb5809f9a00f1f13c7e 15.73MB / 20.54MB 7.8s
+#5 sha256:e5f8fe67c1e12b44e2c94d2a3d28ab9dc50d18231a774cb5809f9a00f1f13c7e 16.78MB / 20.54MB 8.1s
+#5 sha256:e5f8fe67c1e12b44e2c94d2a3d28ab9dc50d18231a774cb5809f9a00f1f13c7e 17.83MB / 20.54MB 8.4s
+#5 sha256:e5f8fe67c1e12b44e2c94d2a3d28ab9dc50d18231a774cb5809f9a00f1f13c7e 18.87MB / 20.54MB 8.6s
+#5 sha256:e5f8fe67c1e12b44e2c94d2a3d28ab9dc50d18231a774cb5809f9a00f1f13c7e 19.92MB / 20.54MB 8.7s
+#5 sha256:e5f8fe67c1e12b44e2c94d2a3d28ab9dc50d18231a774cb5809f9a00f1f13c7e 20.54MB / 20.54MB 9.0s done
+#5 extracting sha256:e5f8fe67c1e12b44e2c94d2a3d28ab9dc50d18231a774cb5809f9a00f1f13c7e
+#5 extracting sha256:e5f8fe67c1e12b44e2c94d2a3d28ab9dc50d18231a774cb5809f9a00f1f13c7e 1.1s done
+#5 DONE 11.0s
+
+#6 [2/2] COPY site/ /usr/share/nginx/html/
+#6 DONE 0.4s
+
+#7 exporting to image
+#7 exporting layers
+#7 exporting layers 0.2s done
+#7 exporting manifest sha256:8e6386bb07ceba746d087837ddc3962b361299d418ade1b277f3f3148b2c9439 0.0s done
+#7 exporting config sha256:1ed03ad363688c99a5aef530ccba72fa30903c4b1aae7406507568fe71903133 0.0s done
+#7 exporting attestation manifest sha256:8d8941635a4766314e526ccc94060ee2e57db855ec3311e8a5085d1f2a04f878 0.1s done
+#7 exporting manifest list sha256:b6bc28ea57a74ad3281a58a74f441980a65ebd4b51b447ab6b1d353cce307f40
+#7 exporting manifest list sha256:b6bc28ea57a74ad3281a58a74f441980a65ebd4b51b447ab6b1d353cce307f40 0.1s done
+#7 naming to docker.io/library/monsite:1.0 0.0s done
+#7 unpacking to docker.io/library/monsite:1.0 0.1s done
+#7 DONE 0.8s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/pd95q8uuymuspshwqqulunx71
+
+[code=0, secondes=17.673]
+
+$ docker run -d --name site -p 127.0.0.1:8080:80 monsite:1.0
+525fdd25f5f0055e094aa920dc5c0881014e546824429ed985ae4d66ac31db43
+docker: Error response from daemon: ports are not available: exposing port TCP 127.0.0.1:8080 -> 127.0.0.1:0: listen tcp4 127.0.0.1:8080: bind: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+
+Run 'docker run --help' for more information
+
+[code=125, secondes=0.689]
+ECHEC EXERCICE ex1: Echec de docker run -d --name site -p 127.0.0.1:8080:80 monsite:1.0: code 125
+
+$ docker build --progress=plain -t salut:cmd -f Dockerfile.cmd .
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile.cmd
+#1 transferring dockerfile:
+#1 transferring dockerfile: 91B 0.0s done
+#1 DONE 0.3s
+
+#2 [internal] load metadata for docker.io/library/alpine:3.20
+#2 DONE 2.4s
+
+#3 [internal] load .dockerignore
+#3 transferring context:
+#3 transferring context: 2B 0.0s done
+#3 DONE 0.3s
+
+#4 [1/1] FROM docker.io/library/alpine:3.20@sha256:d9e853e87e55526f6b2917df91a2115c36dd7c696a35be12163d44e6e2a4b6bc
+#4 resolve docker.io/library/alpine:3.20@sha256:d9e853e87e55526f6b2917df91a2115c36dd7c696a35be12163d44e6e2a4b6bc
+#4 resolve docker.io/library/alpine:3.20@sha256:d9e853e87e55526f6b2917df91a2115c36dd7c696a35be12163d44e6e2a4b6bc 0.2s done
+#4 DONE 0.5s
+
+#5 exporting to image
+#5 exporting layers done
+#5 exporting manifest sha256:8715c4f4ff4702d13b942d957ed84ac2dc42d5ee38a913f18fd6ff22aabc43ef
+#5 exporting manifest sha256:8715c4f4ff4702d13b942d957ed84ac2dc42d5ee38a913f18fd6ff22aabc43ef 0.2s done
+#5 exporting config sha256:d97bb78a039747e1924b3fa1c59edd0d246a8789a8766cee46ff3b762fa02189
+#5 exporting config sha256:d97bb78a039747e1924b3fa1c59edd0d246a8789a8766cee46ff3b762fa02189 0.1s done
+#5 exporting attestation manifest sha256:adf0ca1e3404d68f9ec7985b8ccbb11913256f4907ebf061dd9ecc0fdc42a063
+#5 exporting attestation manifest sha256:adf0ca1e3404d68f9ec7985b8ccbb11913256f4907ebf061dd9ecc0fdc42a063 0.3s done
+#5 exporting manifest list sha256:58e098a30d587a91123693ac0f4a63e0e05d0b4cd98ece799269ffa73a15296d
+#5 exporting manifest list sha256:58e098a30d587a91123693ac0f4a63e0e05d0b4cd98ece799269ffa73a15296d 0.2s done
+#5 naming to docker.io/library/salut:cmd
+#5 naming to docker.io/library/salut:cmd 0.0s done
+#5 unpacking to docker.io/library/salut:cmd
+#5 ...
+
+#4 [1/1] FROM docker.io/library/alpine:3.20@sha256:d9e853e87e55526f6b2917df91a2115c36dd7c696a35be12163d44e6e2a4b6bc
+#4 sha256:25f1d6b1951ac8eb3740558fe94cb83d377bdadf95fd9f98b50d2e1b96130471 3.63MB / 3.63MB 2.6s done
+#4 DONE 3.2s
+
+#5 exporting to image
+#5 unpacking to docker.io/library/salut:cmd 3.3s done
+#5 DONE 4.4s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/unw7saea9pypn40exf7qbd5za
+
+[code=0, secondes=9.389]
+
+$ docker build --progress=plain -t salut:entry -f Dockerfile.entry .
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile.entry
+#1 transferring dockerfile: 108B 0.0s done
+#1 DONE 0.1s
+
+#2 [internal] load metadata for docker.io/library/alpine:3.20
+#2 DONE 0.4s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B 0.0s done
+#3 DONE 0.0s
+
+#4 [1/1] FROM docker.io/library/alpine:3.20@sha256:d9e853e87e55526f6b2917df91a2115c36dd7c696a35be12163d44e6e2a4b6bc
+#4 resolve docker.io/library/alpine:3.20@sha256:d9e853e87e55526f6b2917df91a2115c36dd7c696a35be12163d44e6e2a4b6bc 0.1s done
+#4 DONE 0.1s
+
+#4 [1/1] FROM docker.io/library/alpine:3.20@sha256:d9e853e87e55526f6b2917df91a2115c36dd7c696a35be12163d44e6e2a4b6bc
+#4 CACHED
+
+#5 exporting to image
+#5 exporting layers done
+#5 exporting manifest sha256:76f2af2d05a0c0514cd0ce19ffdaabf23a988254bbafd25169f1b0971b5d69d3 0.0s done
+#5 exporting config sha256:58b9fec6f632d2d80bd7a01dd2026c174742cd1de92d3c265b9c74a177cfc8b7 0.0s done
+#5 exporting attestation manifest sha256:85e3cf29eec235dc5025e5c8fa57259f72b11af9a5d5e2fa7e1f380ef0f74d15
+#5 exporting attestation manifest sha256:85e3cf29eec235dc5025e5c8fa57259f72b11af9a5d5e2fa7e1f380ef0f74d15 0.1s done
+#5 exporting manifest list sha256:878e104e89184cb5ddc8ff7d97b86c4347951ed42d0600e1e2ced91e8ef24ecb 0.0s done
+#5 naming to docker.io/library/salut:entry
+#5 naming to docker.io/library/salut:entry done
+#5 unpacking to docker.io/library/salut:entry 0.0s done
+#5 DONE 0.3s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/n1kqoms227g10oljbdm38yelc
+
+[code=0, secondes=2.307]
+
+$ docker build --progress=plain -t ping:shell -f Dockerfile.shell .
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile.shell
+#1 transferring dockerfile: 79B 0.0s done
+#1 DONE 0.1s
+
+#2 [internal] load metadata for docker.io/library/alpine:3.20
+#2 DONE 0.4s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B 0.0s done
+#3 DONE 0.1s
+
+#4 [1/1] FROM docker.io/library/alpine:3.20@sha256:d9e853e87e55526f6b2917df91a2115c36dd7c696a35be12163d44e6e2a4b6bc
+#4 resolve docker.io/library/alpine:3.20@sha256:d9e853e87e55526f6b2917df91a2115c36dd7c696a35be12163d44e6e2a4b6bc 0.1s done
+#4 CACHED
+
+#5 exporting to image
+#5 exporting layers done
+#5 exporting manifest sha256:5d1330a9683a6117d69d2fcf662a4012b4acb4d8f78268c4e9cb2ec33f9c3101 0.0s done
+#5 exporting config sha256:1818770b7136b6f422a58f81c803cf4f9be6c180e4fed2a529d53fe68ad0c97d 0.0s done
+#5 exporting attestation manifest sha256:1a62505d17c5066c8b52bfc1adbd3349aa96c3ec33ce7ecb87d86dbb7885038a 0.1s done
+#5 exporting manifest list sha256:b0625f0f756044b0f8e5214f7b0829e23230fde7d82c978a86bb1299ca53b25d
+#5 exporting manifest list sha256:b0625f0f756044b0f8e5214f7b0829e23230fde7d82c978a86bb1299ca53b25d 0.0s done
+#5 naming to docker.io/library/ping:shell done
+#5 unpacking to docker.io/library/ping:shell 0.0s done
+#5 DONE 0.3s
+
+ [33m1 warning found (use docker --debug to expand):
+[0m - JSONArgsRecommended: JSON arguments recommended for CMD to prevent unintended behavior related to OS signals (line 2)
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/4i3mlo13fue3cix5r53w1u20k
+
+[code=0, secondes=2.45]
+
+$ docker build --progress=plain -t ping:exec -f Dockerfile.exec .
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile.exec
+#1 transferring dockerfile: 85B 0.1s done
+#1 DONE 0.1s
+
+#2 [internal] load metadata for docker.io/library/alpine:3.20
+#2 DONE 0.4s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B 0.0s done
+#3 DONE 0.0s
+
+#4 [1/1] FROM docker.io/library/alpine:3.20@sha256:d9e853e87e55526f6b2917df91a2115c36dd7c696a35be12163d44e6e2a4b6bc
+#4 resolve docker.io/library/alpine:3.20@sha256:d9e853e87e55526f6b2917df91a2115c36dd7c696a35be12163d44e6e2a4b6bc 0.1s done
+#4 CACHED
+
+#5 exporting to image
+#5 exporting layers done
+#5 exporting manifest sha256:18cd862f24774dee022f16e1b42ae01af037ab5af58a3b41b7b69d989a6b84af 0.0s done
+#5 exporting config sha256:b23456a41f3eeb39da1f774a12f29b5f17e90f0f07e89beaafd2d811293570ec 0.0s done
+#5 exporting attestation manifest sha256:7524acf6849443888346e01e013ed508e55069f2cfb6e5bc951ea3200982c2ed 0.1s done
+#5 exporting manifest list sha256:f88f32bbb8949489b6425dcd9fb5ae18198ec547b370d71bd659386e1f880442
+#5 exporting manifest list sha256:f88f32bbb8949489b6425dcd9fb5ae18198ec547b370d71bd659386e1f880442 0.0s done
+#5 naming to docker.io/library/ping:exec
+#5 naming to docker.io/library/ping:exec done
+#5 unpacking to docker.io/library/ping:exec 0.0s done
+#5 DONE 0.4s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/tzyewzu6cdt2uqw3aivnbtj7u
+
+[code=0, secondes=2.512]
+
+$ docker run --rm salut:cmd
+Bonjour le monde
+
+[code=0, secondes=1.892]
+VERIFICATION : CMD par defaut = True
+
+$ docker run --rm salut:cmd date
+Fri Dec  4 10:06:08 UTC 2026
+
+[code=0, secondes=1.427]
+
+$ docker run --rm salut:entry
+Bonjour le monde
+
+[code=0, secondes=1.46]
+VERIFICATION : ENTRYPOINT + CMD = True
+
+$ docker run --rm salut:entry les ingenieurs
+Bonjour les ingenieurs
+
+[code=0, secondes=1.41]
+VERIFICATION : Arguments remplacent CMD = True
+
+$ docker run -d --name p1 ping:shell
+35baf4717171c305a0bd57b61d05497d1b2cf745d6257eaca4dafaf3990785a3
+
+[code=0, secondes=0.806]
+
+$ docker exec p1 ps
+PID   USER     TIME  COMMAND
+    1 root      0:00 ping localhost
+    7 root      0:00 ps
+
+[code=0, secondes=0.264]
+
+$ docker stop p1
+p1
+
+[code=0, secondes=1.723]
+
+$ docker rm p1
+p1
+
+[code=0, secondes=0.371]
+
+$ docker run -d --name p2 ping:exec
+d725b1938afdb2fceff92b4aa0d99f2eec2f47b70fb3f5d5e18e1ec5497cf03b
+
+[code=0, secondes=0.899]
+
+$ docker exec p2 ps
+PID   USER     TIME  COMMAND
+    1 root      0:00 ping localhost
+    7 root      0:00 ps
+
+[code=0, secondes=0.238]
+
+$ docker stop p2
+p2
+
+[code=0, secondes=1.634]
+
+$ docker rm p2
+p2
+
+[code=0, secondes=0.183]
+
+$ docker build --progress=plain -t params:1 .
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 290B 0.1s done
+#1 DONE 0.1s
+
+#2 [internal] load metadata for docker.io/library/alpine:3.20
+#2 DONE 0.4s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B 0.0s done
+#3 DONE 0.1s
+
+#4 [1/1] FROM docker.io/library/alpine:3.20@sha256:d9e853e87e55526f6b2917df91a2115c36dd7c696a35be12163d44e6e2a4b6bc
+#4 resolve docker.io/library/alpine:3.20@sha256:d9e853e87e55526f6b2917df91a2115c36dd7c696a35be12163d44e6e2a4b6bc 0.1s done
+#4 CACHED
+
+#5 exporting to image
+#5 exporting layers done
+#5 exporting manifest sha256:03d5af555f5debcbf37d2cba4224f0c9c7f6b63197ba0340d8240e6a60d138c7 0.0s done
+#5 exporting config sha256:d6de6dec1f40f7894cdf8ef66c11c88c1639a9a6bc3706902949675dddca8f8b 0.0s done
+#5 exporting attestation manifest sha256:93658947c0fd3a0f64a3870b0f873383526f8264bf1b38a2a46673113cc80def 0.1s done
+#5 exporting manifest list sha256:650da141b654af204bbe95ce24d7fa69975b819b44eda154d1d833a774d8a6df
+#5 exporting manifest list sha256:650da141b654af204bbe95ce24d7fa69975b819b44eda154d1d833a774d8a6df 0.0s done
+#5 naming to docker.io/library/params:1 done
+#5 unpacking to docker.io/library/params:1 0.0s done
+#5 DONE 0.3s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/m955bsh25bsd1rw5q06irzdd3
+
+[code=0, secondes=2.532]
+
+$ docker run --rm params:1
+Environnement : production
+Image construite le inconnue
+3.20.10
+
+[code=0, secondes=1.445]
+VERIFICATION : Valeurs ARG et ENV par defaut = True
+
+$ docker build --progress=plain -t params:2 --build-arg ALPINE_VERSION=3.19 --build-arg BUILD_DATE=2026-12-04 .
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 290B 0.0s done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/alpine:3.19
+#2 DONE 1.5s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B 0.0s done
+#3 DONE 0.0s
+
+#4 [1/1] FROM docker.io/library/alpine:3.19@sha256:6baf43584bcb78f2e5847d1de515f23499913ac9f12bdf834811a3145eb11ca1
+#4 resolve docker.io/library/alpine:3.19@sha256:6baf43584bcb78f2e5847d1de515f23499913ac9f12bdf834811a3145eb11ca1 0.0s done
+#4 DONE 0.1s
+
+#5 exporting to image
+#5 exporting layers done
+#5 exporting manifest sha256:7eebe705bd5cac9e8fd6650db2a5131836ba9e75ed47a5972dccb4a4da197643 0.0s done
+#5 exporting config sha256:39358be0eaeac4c0146e7d038444b1926216d7f8f42174f4e4410b6fda0161e3
+#5 exporting config sha256:39358be0eaeac4c0146e7d038444b1926216d7f8f42174f4e4410b6fda0161e3 0.0s done
+#5 exporting attestation manifest sha256:b8b34136ad22524d98fe84e332a3764bdb002bfb1bb09dc9cba8ca0429e4ba17
+#5 exporting attestation manifest sha256:b8b34136ad22524d98fe84e332a3764bdb002bfb1bb09dc9cba8ca0429e4ba17 0.1s done
+#5 exporting manifest list sha256:759235b4018bc42777a32d19c8e0e61c8c2b424ce609270167aa165ff2e76923
+#5 exporting manifest list sha256:759235b4018bc42777a32d19c8e0e61c8c2b424ce609270167aa165ff2e76923 0.0s done
+#5 naming to docker.io/library/params:2 done
+#5 unpacking to docker.io/library/params:2
+#5 ...
+
+#4 [1/1] FROM docker.io/library/alpine:3.19@sha256:6baf43584bcb78f2e5847d1de515f23499913ac9f12bdf834811a3145eb11ca1
+#4 sha256:17a39c0ba978cc27001e9c56a480f98106e1ab74bd56eb302f9fd4cf758ea43f 3.42MB / 3.42MB 2.5s done
+#4 DONE 2.7s
+
+#5 exporting to image
+#5 unpacking to docker.io/library/params:2 3.0s done
+#5 DONE 3.3s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/ncoz354j7lcqtml7jty996ykw
+
+[code=0, secondes=6.284]
+
+$ docker run --rm params:2
+Environnement : production
+Image construite le 2026-12-04
+3.19.9
+
+[code=0, secondes=1.569]
+VERIFICATION : Arguments de construction appliques = True
+
+$ docker run --rm -e APP_ENV=recette params:2
+Environnement : recette
+Image construite le 2026-12-04
+3.19.9
+
+[code=0, secondes=1.56]
+VERIFICATION : ENV modifiee sans reconstruire = True
+
+$ docker run --rm params:2 env
+PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+HOSTNAME=e48e2d7cc0c7
+APP_ENV=production
+APP_MESSAGE=Image construite le 2026-12-04
+HOME=/root
+
+[code=0, secondes=1.531]
+VERIFICATION : ARG absent du conteneur = True
+
+$ docker build --progress=plain -t api:lent -f Dockerfile.lent .
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile.lent
+#1 transferring dockerfile: 149B 0.0s done
+#1 DONE 0.1s
+
+#2 [internal] load metadata for docker.io/library/node:20-alpine
+#2 DONE 3.2s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B 0.0s done
+#3 DONE 0.1s
+
+#4 [internal] load build context
+#4 DONE 0.0s
+
+#5 [1/4] FROM docker.io/library/node:20-alpine@sha256:fb4cd12c85ee03686f6af5362a0b0d56d50c58a04632e6c0fb8363f609372293
+#5 resolve docker.io/library/node:20-alpine@sha256:fb4cd12c85ee03686f6af5362a0b0d56d50c58a04632e6c0fb8363f609372293 0.1s done
+#5 DONE 0.3s
+
+#4 [internal] load build context
+#4 transferring context: 788B 0.0s done
+#4 DONE 0.2s
+
+#5 [1/4] FROM docker.io/library/node:20-alpine@sha256:fb4cd12c85ee03686f6af5362a0b0d56d50c58a04632e6c0fb8363f609372293
+#5 sha256:fff4e2c1b189bf87d63ad8bd07f7f4eb288d6f2b6a07a8bb44c60e8c075d2096 0B / 445B 0.2s
+#5 sha256:fff4e2c1b189bf87d63ad8bd07f7f4eb288d6f2b6a07a8bb44c60e8c075d2096 445B / 445B 0.2s done
+#5 sha256:b2cbbfe903b0821005780971ddc5892edcc4ce74c5a48d82e1d2b382edac3122 0B / 1.26MB 0.3s
+#5 sha256:4feea04c154301db6f4a496efa397b3db96603b1c009c797cfdde77bea8b3287 0B / 43.23MB 0.2s
+#5 sha256:6a0ac1617861a677b045b7ff88545213ec31c0ff08763195a70a4a5adda577bb 0B / 3.86MB 0.2s
+#5 sha256:b2cbbfe903b0821005780971ddc5892edcc4ce74c5a48d82e1d2b382edac3122 1.05MB / 1.26MB 1.2s
+#5 sha256:b2cbbfe903b0821005780971ddc5892edcc4ce74c5a48d82e1d2b382edac3122 1.26MB / 1.26MB 1.3s done
+#5 sha256:6a0ac1617861a677b045b7ff88545213ec31c0ff08763195a70a4a5adda577bb 1.05MB / 3.86MB 1.7s
+#5 sha256:6a0ac1617861a677b045b7ff88545213ec31c0ff08763195a70a4a5adda577bb 2.10MB / 3.86MB 2.3s
+#5 sha256:4feea04c154301db6f4a496efa397b3db96603b1c009c797cfdde77bea8b3287 3.15MB / 43.23MB 2.7s
+#5 sha256:6a0ac1617861a677b045b7ff88545213ec31c0ff08763195a70a4a5adda577bb 3.15MB / 3.86MB 2.9s
+#5 sha256:6a0ac1617861a677b045b7ff88545213ec31c0ff08763195a70a4a5adda577bb 3.86MB / 3.86MB 3.4s done
+#5 extracting sha256:6a0ac1617861a677b045b7ff88545213ec31c0ff08763195a70a4a5adda577bb
+#5 extracting sha256:6a0ac1617861a677b045b7ff88545213ec31c0ff08763195a70a4a5adda577bb 0.3s done
+#5 sha256:4feea04c154301db6f4a496efa397b3db96603b1c009c797cfdde77bea8b3287 6.29MB / 43.23MB 4.4s
+#5 sha256:4feea04c154301db6f4a496efa397b3db96603b1c009c797cfdde77bea8b3287 9.44MB / 43.23MB 4.7s
+#5 sha256:4feea04c154301db6f4a496efa397b3db96603b1c009c797cfdde77bea8b3287 12.58MB / 43.23MB 5.4s
+#5 sha256:4feea04c154301db6f4a496efa397b3db96603b1c009c797cfdde77bea8b3287 16.78MB / 43.23MB 5.9s
+#5 sha256:4feea04c154301db6f4a496efa397b3db96603b1c009c797cfdde77bea8b3287 19.92MB / 43.23MB 6.5s
+#5 sha256:4feea04c154301db6f4a496efa397b3db96603b1c009c797cfdde77bea8b3287 23.07MB / 43.23MB 7.1s
+#5 sha256:4feea04c154301db6f4a496efa397b3db96603b1c009c797cfdde77bea8b3287 26.21MB / 43.23MB 7.7s
+#5 sha256:4feea04c154301db6f4a496efa397b3db96603b1c009c797cfdde77bea8b3287 29.36MB / 43.23MB 8.6s
+#5 sha256:4feea04c154301db6f4a496efa397b3db96603b1c009c797cfdde77bea8b3287 32.51MB / 43.23MB 9.0s
+#5 sha256:4feea04c154301db6f4a496efa397b3db96603b1c009c797cfdde77bea8b3287 35.65MB / 43.23MB 9.3s
+#5 sha256:4feea04c154301db6f4a496efa397b3db96603b1c009c797cfdde77bea8b3287 38.80MB / 43.23MB 10.1s
+#5 sha256:4feea04c154301db6f4a496efa397b3db96603b1c009c797cfdde77bea8b3287 41.94MB / 43.23MB 10.4s
+#5 sha256:4feea04c154301db6f4a496efa397b3db96603b1c009c797cfdde77bea8b3287 43.23MB / 43.23MB 10.6s done
+#5 extracting sha256:4feea04c154301db6f4a496efa397b3db96603b1c009c797cfdde77bea8b3287
+#5 extracting sha256:4feea04c154301db6f4a496efa397b3db96603b1c009c797cfdde77bea8b3287 2.9s done
+#5 DONE 13.8s
+
+#5 [1/4] FROM docker.io/library/node:20-alpine@sha256:fb4cd12c85ee03686f6af5362a0b0d56d50c58a04632e6c0fb8363f609372293
+#5 extracting sha256:b2cbbfe903b0821005780971ddc5892edcc4ce74c5a48d82e1d2b382edac3122 0.1s done
+#5 DONE 14.0s
+
+#5 [1/4] FROM docker.io/library/node:20-alpine@sha256:fb4cd12c85ee03686f6af5362a0b0d56d50c58a04632e6c0fb8363f609372293
+#5 extracting sha256:fff4e2c1b189bf87d63ad8bd07f7f4eb288d6f2b6a07a8bb44c60e8c075d2096 0.0s done
+#5 DONE 14.0s
+
+#6 [2/4] WORKDIR /app
+#6 DONE 0.7s
+
+#7 [3/4] COPY . .
+#7 DONE 0.1s
+
+#8 [4/4] RUN npm install --omit=dev
+#8 8.252
+#8 8.252 added 68 packages, and audited 69 packages in 7s
+#8 8.252
+#8 8.252 18 packages are looking for funding
+#8 8.252   run `npm fund` for details
+#8 8.255
+#8 8.255 found 0 vulnerabilities
+#8 8.260 npm notice
+#8 8.260 npm notice New major version of npm available! 10.8.2 -> 12.2.3
+#8 8.260 npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+#8 8.260 npm notice To update run: npm install -g npm@12.2.3
+#8 8.260 npm notice
+#8 DONE 8.5s
+
+#9 exporting to image
+#9 exporting layers
+#9 exporting layers 1.6s done
+#9 exporting manifest sha256:c47405c70beb649aa6405b84a1d999d26d1e954b2ff67c269199630625afa4cb
+#9 exporting manifest sha256:c47405c70beb649aa6405b84a1d999d26d1e954b2ff67c269199630625afa4cb 0.2s done
+#9 exporting config sha256:16cc810a0c65561ebd2049a4c739d6d3e56cd448e2dfdbc249126d97026e0d89
+#9 exporting config sha256:16cc810a0c65561ebd2049a4c739d6d3e56cd448e2dfdbc249126d97026e0d89 0.2s done
+#9 exporting attestation manifest sha256:c51e9b8889a69772a99f8750c8c319103f71178ca048d745bd55968789d672ac
+#9 exporting attestation manifest sha256:c51e9b8889a69772a99f8750c8c319103f71178ca048d745bd55968789d672ac 0.4s done
+#9 exporting manifest list sha256:bfc53e423f180f3fe79a8acd9e538d3a921956d441f9051202061ae9c8c77984
+#9 exporting manifest list sha256:bfc53e423f180f3fe79a8acd9e538d3a921956d441f9051202061ae9c8c77984 0.2s done
+#9 naming to docker.io/library/api:lent
+#9 naming to docker.io/library/api:lent 0.0s done
+#9 unpacking to docker.io/library/api:lent
+#9 unpacking to docker.io/library/api:lent 1.1s done
+#9 DONE 3.8s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/n40b8ciq7wwz7l1g31mny5p03
+
+[code=0, secondes=32.963]
+
+$ docker build --progress=plain -t api:lent -f Dockerfile.lent .
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile.lent
+#1 transferring dockerfile: 149B 0.0s done
+#1 DONE 0.1s
+
+#2 [internal] load metadata for docker.io/library/node:20-alpine
+#2 DONE 0.6s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.1s
+
+#4 [internal] load build context
+#4 DONE 0.0s
+
+#5 [1/4] FROM docker.io/library/node:20-alpine@sha256:fb4cd12c85ee03686f6af5362a0b0d56d50c58a04632e6c0fb8363f609372293
+#5 resolve docker.io/library/node:20-alpine@sha256:fb4cd12c85ee03686f6af5362a0b0d56d50c58a04632e6c0fb8363f609372293
+#5 resolve docker.io/library/node:20-alpine@sha256:fb4cd12c85ee03686f6af5362a0b0d56d50c58a04632e6c0fb8363f609372293 0.2s done
+#5 DONE 0.3s
+
+#4 [internal] load build context
+#4 transferring context: 439B 0.2s done
+#4 DONE 0.2s
+
+#6 [2/4] WORKDIR /app
+#6 CACHED
+
+#7 [3/4] COPY . .
+#7 DONE 0.4s
+
+#8 [4/4] RUN npm install --omit=dev
+#8 9.541
+#8 9.541 added 68 packages, and audited 69 packages in 8s
+#8 9.541
+#8 9.542 18 packages are looking for funding
+#8 9.542   run `npm fund` for details
+#8 9.545
+#8 9.545 found 0 vulnerabilities
+#8 9.549 npm notice
+#8 9.549 npm notice New major version of npm available! 10.8.2 -> 12.2.3
+#8 9.549 npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+#8 9.549 npm notice To update run: npm install -g npm@12.2.3
+#8 9.549 npm notice
+#8 DONE 9.9s
+
+#9 exporting to image
+#9 exporting layers
+#9 exporting layers 1.8s done
+#9 exporting manifest sha256:0d14a693cf1cac35cb4a808107daf4282765b2c34e576f998d9bb3591afc0a44
+#9 exporting manifest sha256:0d14a693cf1cac35cb4a808107daf4282765b2c34e576f998d9bb3591afc0a44 0.2s done
+#9 exporting config sha256:1cbda20987b5fb56e8a7921ef196efa07804b9ff62a5948c3a63877149720700
+#9 exporting config sha256:1cbda20987b5fb56e8a7921ef196efa07804b9ff62a5948c3a63877149720700 0.2s done
+#9 exporting attestation manifest sha256:1c6b81ffdae7b0476bff03c2abee3cbbf6ec1b967e91ca0abc554087d1447267
+#9 exporting attestation manifest sha256:1c6b81ffdae7b0476bff03c2abee3cbbf6ec1b967e91ca0abc554087d1447267 0.3s done
+#9 exporting manifest list sha256:ab130986439c6d9c351b3740a71177eacd9344b98b550c0627a828cc27f4811f
+#9 exporting manifest list sha256:ab130986439c6d9c351b3740a71177eacd9344b98b550c0627a828cc27f4811f 0.2s done
+#9 naming to docker.io/library/api:lent 0.0s done
+#9 unpacking to docker.io/library/api:lent
+#9 unpacking to docker.io/library/api:lent 1.1s done
+#9 DONE 4.0s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/kljol3pnteue6nanu0ip1oyxu
+
+[code=0, secondes=17.849]
+
+$ docker build --progress=plain -t api:rapide .
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 168B 0.0s done
+#1 DONE 0.1s
+
+#2 [internal] load metadata for docker.io/library/node:20-alpine
+#2 DONE 0.6s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B 0.0s done
+#3 DONE 0.1s
+
+#4 [internal] load build context
+#4 transferring context: 126B 0.0s done
+#4 DONE 0.1s
+
+#5 [1/5] FROM docker.io/library/node:20-alpine@sha256:fb4cd12c85ee03686f6af5362a0b0d56d50c58a04632e6c0fb8363f609372293
+#5 resolve docker.io/library/node:20-alpine@sha256:fb4cd12c85ee03686f6af5362a0b0d56d50c58a04632e6c0fb8363f609372293
+#5 resolve docker.io/library/node:20-alpine@sha256:fb4cd12c85ee03686f6af5362a0b0d56d50c58a04632e6c0fb8363f609372293 0.2s done
+#5 DONE 0.2s
+
+#6 [2/5] WORKDIR /app
+#6 CACHED
+
+#7 [3/5] COPY package*.json ./
+#7 DONE 0.4s
+
+#8 [4/5] RUN npm install --omit=dev
+#8 8.466
+#8 8.466 added 68 packages, and audited 69 packages in 7s
+#8 8.466
+#8 8.466 18 packages are looking for funding
+#8 8.466   run `npm fund` for details
+#8 8.472
+#8 8.472 found 0 vulnerabilities
+#8 8.478 npm notice
+#8 8.478 npm notice New major version of npm available! 10.8.2 -> 12.2.3
+#8 8.478 npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+#8 8.478 npm notice To update run: npm install -g npm@12.2.3
+#8 8.478 npm notice
+#8 DONE 8.7s
+
+#9 [5/5] COPY . .
+#9 DONE 0.1s
+
+#10 exporting to image
+#10 exporting layers
+#10 exporting layers 0.9s done
+#10 exporting manifest sha256:57efa20290a12b4cceb7975defa63f314d50992251ac966e0b2ad91dc970741b 0.0s done
+#10 exporting config sha256:72bb6b7ecea8e82d57f29f710d8610d1b26325b8338860eca442537da74c79af 0.0s done
+#10 exporting attestation manifest sha256:dd286e9a330bd6ebdf11cf7d162d43a15e638aecddf0441b144c43fb6cf1238b
+#10 exporting attestation manifest sha256:dd286e9a330bd6ebdf11cf7d162d43a15e638aecddf0441b144c43fb6cf1238b 0.1s done
+#10 exporting manifest list sha256:7cf7c8d67c1b5e5fcae3aff74b057fded41c5bee1464383e5750f722f101a0fb 0.1s done
+#10 naming to docker.io/library/api:rapide
+#10 naming to docker.io/library/api:rapide done
+#10 unpacking to docker.io/library/api:rapide
+#10 unpacking to docker.io/library/api:rapide 0.9s done
+#10 DONE 2.2s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/her5hizfq7z236dxc7ne664ic
+
+[code=0, secondes=13.737]
+
+$ docker build --progress=plain -t api:rapide .
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 168B 0.0s done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/node:20-alpine
+#2 DONE 0.4s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B 0.0s done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 transferring context: 433B 0.1s done
+#4 DONE 0.1s
+
+#5 [1/5] FROM docker.io/library/node:20-alpine@sha256:fb4cd12c85ee03686f6af5362a0b0d56d50c58a04632e6c0fb8363f609372293
+#5 resolve docker.io/library/node:20-alpine@sha256:fb4cd12c85ee03686f6af5362a0b0d56d50c58a04632e6c0fb8363f609372293 0.1s done
+#5 DONE 0.1s
+
+#6 [2/5] WORKDIR /app
+#6 CACHED
+
+#7 [3/5] COPY package*.json ./
+#7 CACHED
+
+#8 [4/5] RUN npm install --omit=dev
+#8 CACHED
+
+#9 [5/5] COPY . .
+#9 DONE 0.3s
+
+#10 exporting to image
+#10 exporting layers 0.1s done
+#10 exporting manifest sha256:8515eab5f385ebeeb6068356b5cf9e494baf2ae9bde58dc043cffd846d65f5e2 0.0s done
+#10 exporting config sha256:7ea22820879310b97017d4efbcd7d87c9534ef0ac4eed596a6a19add59085867 0.0s done
+#10 exporting attestation manifest sha256:215b80e5e737378a0733d0242d2406aae09838f511a8e103c96f5c1f5aec035d
+#10 exporting attestation manifest sha256:215b80e5e737378a0733d0242d2406aae09838f511a8e103c96f5c1f5aec035d 0.1s done
+#10 exporting manifest list sha256:daea02dd516de62705e09236316be1c63b65aad47fd1c585738c05dbf73221e4
+#10 exporting manifest list sha256:daea02dd516de62705e09236316be1c63b65aad47fd1c585738c05dbf73221e4 0.0s done
+#10 naming to docker.io/library/api:rapide done
+#10 unpacking to docker.io/library/api:rapide 0.1s done
+#10 DONE 0.5s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/10izc1g2xv7qmeiddlwr056qh
+
+[code=0, secondes=2.78]
+VERIFICATION : Couche npm install conservee dans le cache apres modification du code = True
+
+$ docker run -d --name api -p 127.0.0.1:3000:3000 api:rapide
+1bf5c03cf7e34f3bda56fb878d56db9ae56a3fc57d8b5886be7227c1a7bcf05d
+
+[code=0, secondes=1.048]
+VERIFICATION : http://127.0.0.1:3000 HTTP 200 = True
+VERIFICATION : http://127.0.0.1:3000 contient cache valide = True
+HTTP http://127.0.0.1:3000
+{"message":"API des salles - cache valide","conteneur":"1bf5c03cf7e3"}
+
+$ docker rm -f api
+api
+
+[code=0, secondes=1.227]
+
+$ "C:\Program Files\nodejs\npm.cmd" install --no-audit --no-fund
+
+added 68 packages in 11s
+
+[code=0, secondes=11.962]
+
+$ docker build --no-cache --progress=plain -t api:ctx .
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 168B 0.0s done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/node:20-alpine
+#2 DONE 0.4s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B 0.0s done
+#3 DONE 0.1s
+
+#4 [1/5] FROM docker.io/library/node:20-alpine@sha256:fb4cd12c85ee03686f6af5362a0b0d56d50c58a04632e6c0fb8363f609372293
+#4 resolve docker.io/library/node:20-alpine@sha256:fb4cd12c85ee03686f6af5362a0b0d56d50c58a04632e6c0fb8363f609372293 0.1s done
+#4 DONE 0.1s
+
+#5 [2/5] WORKDIR /app
+#5 CACHED
+
+#6 [internal] load build context
+#6 transferring context: 1.18MB 4.9s
+#6 transferring context: 2.45MB 8.7s done
+#6 DONE 8.7s
+
+#7 [3/5] COPY package*.json ./
+#7 DONE 0.1s
+
+#8 [4/5] RUN npm install --omit=dev
+#8 4.455
+#8 4.455 added 68 packages, and audited 69 packages in 4s
+#8 4.455
+#8 4.455 18 packages are looking for funding
+#8 4.455   run `npm fund` for details
+#8 4.458
+#8 4.458 found 0 vulnerabilities
+#8 4.460 npm notice
+#8 4.460 npm notice New major version of npm available! 10.8.2 -> 12.2.3
+#8 4.460 npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+#8 4.460 npm notice To update run: npm install -g npm@12.2.3
+#8 4.460 npm notice
+#8 DONE 4.6s
+
+#9 [5/5] COPY . .
+#9 DONE 0.4s
+
+#10 exporting to image
+#10 exporting layers
+#10 exporting layers 0.7s done
+#10 exporting manifest sha256:b74fd9929ca361c5c0a8a73a154ca02823501345867b623dadab1cfdf0c49595 0.0s done
+#10 exporting config sha256:4dd004e0e59c48f8682dbc2d72511052e93b7d46f543343a49f0a0c8013f7250 0.0s done
+#10 exporting attestation manifest sha256:8100b8d77646f3c91d73bea4d1c4284f3d06ea93c0c4acc3ba2d211041d2f5a3
+#10 exporting attestation manifest sha256:8100b8d77646f3c91d73bea4d1c4284f3d06ea93c0c4acc3ba2d211041d2f5a3 0.1s done
+#10 exporting manifest list sha256:10d5d49f51fee0e2fd1127ebce496dd8c0b2c6bb7eb3f6823fdd3439f865dc1a 0.0s done
+#10 naming to docker.io/library/api:ctx
+#10 naming to docker.io/library/api:ctx done
+#10 unpacking to docker.io/library/api:ctx
+#10 unpacking to docker.io/library/api:ctx 0.8s done
+#10 DONE 1.8s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/vo0edw3sohpjk9u3f7afxznzp
+
+[code=0, secondes=17.624]
+
+$ docker run --rm api:ctx ls -a /app
+.
+..
+.env
+Dockerfile
+Dockerfile.lent
+logs
+node_modules
+package-lock.json
+package.json
+server.js
+
+[code=0, secondes=1.514]
+VERIFICATION : Fichiers parasites presents sans dockerignore = True
+
+$ docker build --no-cache --progress=plain -t api:ctx-ignore .
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 168B 0.0s done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/node:20-alpine
+#2 DONE 0.5s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 115B 0.0s done
+#3 DONE 0.1s
+
+#4 [internal] load build context
+#4 transferring context: 100B 0.1s done
+#4 DONE 0.1s
+
+#5 [1/5] FROM docker.io/library/node:20-alpine@sha256:fb4cd12c85ee03686f6af5362a0b0d56d50c58a04632e6c0fb8363f609372293
+#5 resolve docker.io/library/node:20-alpine@sha256:fb4cd12c85ee03686f6af5362a0b0d56d50c58a04632e6c0fb8363f609372293 0.1s done
+#5 DONE 0.1s
+
+#6 [2/5] WORKDIR /app
+#6 CACHED
+
+#7 [3/5] COPY package*.json ./
+#7 DONE 0.1s
+
+#8 [4/5] RUN npm install --omit=dev
+#8 4.430
+#8 4.430 added 68 packages, and audited 69 packages in 4s
+#8 4.431
+#8 4.431 18 packages are looking for funding
+#8 4.431   run `npm fund` for details
+#8 4.434
+#8 4.434 found 0 vulnerabilities
+#8 4.440 npm notice
+#8 4.440 npm notice New major version of npm available! 10.8.2 -> 12.2.3
+#8 4.440 npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+#8 4.440 npm notice To update run: npm install -g npm@12.2.3
+#8 4.440 npm notice
+#8 DONE 4.6s
+
+#9 [5/5] COPY . .
+#9 DONE 0.1s
+
+#10 exporting to image
+#10 exporting layers
+#10 exporting layers 0.7s done
+#10 exporting manifest sha256:3c3f9bcd7de821a9da758a5098e20089fcc18bad2dc98e9ba87ccf578d454931 0.0s done
+#10 exporting config sha256:495d4de9175ede3c817ce404066c65db1bcc8ccd532a0ded14d193f5c86c46bd 0.0s done
+#10 exporting attestation manifest sha256:1859a5d6f9ea237b837a5608ff355adbb499d9dc470c430b6f1d441d5fd77c9d
+#10 exporting attestation manifest sha256:1859a5d6f9ea237b837a5608ff355adbb499d9dc470c430b6f1d441d5fd77c9d 0.1s done
+#10 exporting manifest list sha256:232ea14e1cd94fba26dabf092ca92d8697099ad0d0e16c9300dfee480f65b166 0.0s done
+#10 naming to docker.io/library/api:ctx-ignore
+#10 naming to docker.io/library/api:ctx-ignore done
+#10 unpacking to docker.io/library/api:ctx-ignore
+#10 unpacking to docker.io/library/api:ctx-ignore 0.5s done
+#10 DONE 1.5s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/gc5orawu15iqnnmxlc71yxtga
+
+[code=0, secondes=8.385]
+
+$ docker run --rm api:ctx-ignore ls -a /app
+.
+..
+node_modules
+package-lock.json
+package.json
+server.js
+
+[code=0, secondes=1.526]
+VERIFICATION : Fichiers parasites exclus avec dockerignore = True
+
+$ docker build --progress=plain -t api:rapide .
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 168B 0.0s done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/node:20-alpine
+#2 DONE 0.4s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 115B 0.1s done
+#3 DONE 0.1s
+
+#4 [internal] load build context
+#4 transferring context: 100B 0.0s done
+#4 DONE 0.0s
+
+#5 [1/5] FROM docker.io/library/node:20-alpine@sha256:fb4cd12c85ee03686f6af5362a0b0d56d50c58a04632e6c0fb8363f609372293
+#5 resolve docker.io/library/node:20-alpine@sha256:fb4cd12c85ee03686f6af5362a0b0d56d50c58a04632e6c0fb8363f609372293 0.1s done
+#5 DONE 0.1s
+
+#6 [2/5] WORKDIR /app
+#6 CACHED
+
+#7 [3/5] COPY package*.json ./
+#7 CACHED
+
+#8 [4/5] RUN npm install --omit=dev
+#8 CACHED
+
+#9 [5/5] COPY . .
+#9 CACHED
+
+#10 exporting to image
+#10 exporting layers 0.0s done
+#10 exporting manifest sha256:3c3f9bcd7de821a9da758a5098e20089fcc18bad2dc98e9ba87ccf578d454931 done
+#10 exporting config sha256:495d4de9175ede3c817ce404066c65db1bcc8ccd532a0ded14d193f5c86c46bd done
+#10 exporting attestation manifest sha256:108d8c9b1d07f832ceba08683b4224ebf5341cbd3813dec7a36f65f46f835104 0.1s done
+#10 exporting manifest list sha256:1c7a065198cae5611ced0922b91a72f00ceccb2c9957b3ff256f9886449e4fd5
+#10 exporting manifest list sha256:1c7a065198cae5611ced0922b91a72f00ceccb2c9957b3ff256f9886449e4fd5 0.0s done
+#10 naming to docker.io/library/api:rapide done
+#10 unpacking to docker.io/library/api:rapide 0.0s done
+#10 DONE 0.4s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/zrpaeu4s604lgkd49o7mz8woj
+
+[code=0, secondes=2.474]
+
+$ docker run -d --name api -p 127.0.0.1:3000:3000 api:rapide
+8ad12361fa6415bf2359496fe9f3641380a21995f9798891f1a75429b69e1963
+
+[code=0, secondes=1.08]
+VERIFICATION : http://127.0.0.1:3000 HTTP 200 = True
+VERIFICATION : http://127.0.0.1:3000 contient API des salles = True
+HTTP http://127.0.0.1:3000
+{"message":"API des salles","conteneur":"8ad12361fa64"}
+
+$ docker pull python:3.12
+3.12: Pulling from library/python
+ab60e49e3dc7: Pulling fs layer
+f0be6780dc18: Pulling fs layer
+726c2f0f7f10: Pulling fs layer
+133e21d3e00f: Pulling fs layer
+c2acb1a7e244: Pulling fs layer
+10482f025baa: Pulling fs layer
+807982f6af4f: Pulling fs layer
+799c2fa506a7: Download complete
+ab60e49e3dc7: Download complete
+726c2f0f7f10: Download complete
+cd86a345932a: Download complete
+10482f025baa: Download complete
+f0be6780dc18: Download complete
+133e21d3e00f: Download complete
+c2acb1a7e244: Download complete
+133e21d3e00f: Pull complete
+f0be6780dc18: Pull complete
+c2acb1a7e244: Pull complete
+807982f6af4f: Download complete
+807982f6af4f: Pull complete
+726c2f0f7f10: Pull complete
+10482f025baa: Pull complete
+ab60e49e3dc7: Pull complete
+Digest: sha256:c4aa5ba43fd26d3474002e6cac09b44e1ff61bd25429a727db81c2d3bd502bcd
+Status: Downloaded newer image for python:3.12
+docker.io/library/python:3.12
+
+[code=0, secondes=105.129]
+
+$ docker pull python:3.12-slim
+3.12-slim: Pulling from library/python
+286d8c291daa: Pulling fs layer
+e3e428093f5e: Pulling fs layer
+30cf67d7101c: Pulling fs layer
+40748add9f4f: Pulling fs layer
+21a336b2ac9e: Download complete
+286d8c291daa: Download complete
+111e8faa2bc5: Download complete
+e3e428093f5e: Download complete
+30cf67d7101c: Download complete
+40748add9f4f: Download complete
+40748add9f4f: Pull complete
+30cf67d7101c: Pull complete
+e3e428093f5e: Pull complete
+286d8c291daa: Pull complete
+Digest: sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+Status: Downloaded newer image for python:3.12-slim
+docker.io/library/python:3.12-slim
+
+[code=0, secondes=35.81]
+
+$ docker pull python:3.12-alpine
+3.12-alpine: Pulling from library/python
+cc36311dc778: Pulling fs layer
+113b91713f05: Pulling fs layer
+aa121b1b1cdb: Pulling fs layer
+cc36311dc778: Download complete
+aa121b1b1cdb: Download complete
+aa121b1b1cdb: Pull complete
+69d5cdcd015f: Download complete
+bfa9e4cb3258: Download complete
+113b91713f05: Download complete
+113b91713f05: Pull complete
+cc36311dc778: Pull complete
+Digest: sha256:c5ba3deef00c7758561a0f03c26f44f10589263d40e732b8748e0d1f38f6dd89
+Status: Downloaded newer image for python:3.12-alpine
+docker.io/library/python:3.12-alpine
+
+[code=0, secondes=9.618]
+
+$ docker images python
+IMAGE                ID             DISK USAGE   CONTENT SIZE   EXTRA
+python:3.12          c4aa5ba43fd2       1.62GB          430MB
+python:3.12-alpine   c5ba3deef00c       74.8MB         18.7MB
+python:3.12-slim     5b5fe805d367        179MB         45.4MB
+
+[code=0, secondes=0.476]
+
+$ docker image inspect --format {{.Size}} python:3.12
+412114330
+
+[code=0, secondes=0.269]
+
+$ docker image inspect --format {{.Size}} python:3.12-slim
+43272757
+
+[code=0, secondes=0.278]
+
+$ docker image inspect --format {{.Size}} python:3.12-alpine
+18062755
+
+[code=0, secondes=0.278]
+
+$ docker build --progress=plain -t curl:gros -f Dockerfile.gros .
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile.gros
+#1 transferring dockerfile:
+#1 transferring dockerfile: 147B 0.0s done
+#1 DONE 0.3s
+
+#2 [internal] load metadata for docker.io/library/debian:bookworm-slim
+#2 DONE 2.9s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B 0.0s done
+#3 DONE 0.2s
+
+#4 [1/4] FROM docker.io/library/debian:bookworm-slim@sha256:e67eeead736ff7bbe258ef088bff683635c561b1fcfefad0806c1df4ab49ce0e
+#4 resolve docker.io/library/debian:bookworm-slim@sha256:e67eeead736ff7bbe258ef088bff683635c561b1fcfefad0806c1df4ab49ce0e
+#4 resolve docker.io/library/debian:bookworm-slim@sha256:e67eeead736ff7bbe258ef088bff683635c561b1fcfefad0806c1df4ab49ce0e 0.1s done
+#4 DONE 0.3s
+
+#4 [1/4] FROM docker.io/library/debian:bookworm-slim@sha256:e67eeead736ff7bbe258ef088bff683635c561b1fcfefad0806c1df4ab49ce0e
+#4 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 0B / 28.25MB 0.2s
+#4 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 2.10MB / 28.25MB 3.5s
+#4 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 4.19MB / 28.25MB 5.3s
+#4 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 6.29MB / 28.25MB 6.6s
+#4 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 8.39MB / 28.25MB 8.0s
+#4 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 10.49MB / 28.25MB 9.3s
+#4 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 12.58MB / 28.25MB 10.8s
+#4 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 14.68MB / 28.25MB 11.9s
+#4 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 16.78MB / 28.25MB 12.9s
+#4 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 18.87MB / 28.25MB 13.8s
+#4 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 20.97MB / 28.25MB 14.4s
+#4 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 23.07MB / 28.25MB 15.0s
+#4 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 25.17MB / 28.25MB 15.6s
+#4 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 27.26MB / 28.25MB 16.2s
+#4 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 28.25MB / 28.25MB 16.5s done
+#4 extracting sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4
+#4 extracting sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 2.3s done
+#4 DONE 19.3s
+
+#5 [2/4] RUN apt-get update
+#5 1.034 Get:1 http://deb.debian.org/debian bookworm InRelease [151 kB]
+#5 1.555 Get:2 http://deb.debian.org/debian bookworm-updates InRelease [55.4 kB]
+#5 1.628 Get:3 http://deb.debian.org/debian-security bookworm-security InRelease [34.8 kB]
+#5 1.765 Get:4 http://deb.debian.org/debian bookworm/main amd64 Packages [8790 kB]
+#5 4.386 Get:5 http://deb.debian.org/debian bookworm-updates/main amd64 Packages [6924 B]
+#5 4.462 Get:6 http://deb.debian.org/debian-security bookworm-security/main amd64 Packages [386 kB]
+#5 7.380 Fetched 9425 kB in 7s (1429 kB/s)
+#5 7.380 Reading package lists...
+#5 DONE 9.5s
+
+#6 [3/4] RUN apt-get install -y curl
+#6 0.855 Reading package lists...
+#6 2.328 Building dependency tree...
+#6 2.662 Reading state information...
+#6 2.982 The following additional packages will be installed:
+#6 2.987   ca-certificates krb5-locales libbrotli1 libcurl4 libgssapi-krb5-2
+#6 2.987   libk5crypto3 libkeyutils1 libkrb5-3 libkrb5support0 libldap-2.5-0
+#6 2.987   libldap-common libnghttp2-14 libpsl5 librtmp1 libsasl2-2 libsasl2-modules
+#6 2.988   libsasl2-modules-db libssh2-1 libssl3 openssl publicsuffix
+#6 2.990 Suggested packages:
+#6 2.990   krb5-doc krb5-user libsasl2-modules-gssapi-mit
+#6 2.990   | libsasl2-modules-gssapi-heimdal libsasl2-modules-ldap libsasl2-modules-otp
+#6 2.990   libsasl2-modules-sql
+#6 3.304 The following NEW packages will be installed:
+#6 3.304   ca-certificates curl krb5-locales libbrotli1 libcurl4 libgssapi-krb5-2
+#6 3.304   libk5crypto3 libkeyutils1 libkrb5-3 libkrb5support0 libldap-2.5-0
+#6 3.304   libldap-common libnghttp2-14 libpsl5 librtmp1 libsasl2-2 libsasl2-modules
+#6 3.305   libsasl2-modules-db libssh2-1 libssl3 openssl publicsuffix
+#6 3.548 0 upgraded, 22 newly installed, 0 to remove and 6 not upgraded.
+#6 3.548 Need to get 6132 kB of archives.
+#6 3.548 After this operation, 15.8 MB of additional disk space will be used.
+#6 3.548 Get:1 http://deb.debian.org/debian-security bookworm-security/main amd64 libssl3 amd64 3.0.22-1~deb12u2 [2040 kB]
+#6 4.507 Get:2 http://deb.debian.org/debian-security bookworm-security/main amd64 openssl amd64 3.0.22-1~deb12u2 [1442 kB]
+#6 5.751 Get:3 http://deb.debian.org/debian-security bookworm-security/main amd64 ca-certificates all 20250419~deb12u2 [161 kB]
+#6 5.804 Get:4 http://deb.debian.org/debian bookworm/main amd64 krb5-locales all 1.20.1-2+deb12u5 [63.5 kB]
+#6 5.819 Get:5 http://deb.debian.org/debian-security bookworm-security/main amd64 libbrotli1 amd64 1.0.9-2+deb12u1 [275 kB]
+#6 5.851 Get:6 http://deb.debian.org/debian bookworm/main amd64 libkrb5support0 amd64 1.20.1-2+deb12u5 [33.2 kB]
+#6 5.862 Get:7 http://deb.debian.org/debian bookworm/main amd64 libk5crypto3 amd64 1.20.1-2+deb12u5 [79.7 kB]
+#6 5.874 Get:8 http://deb.debian.org/debian bookworm/main amd64 libkeyutils1 amd64 1.6.3-2 [8808 B]
+#6 5.877 Get:9 http://deb.debian.org/debian bookworm/main amd64 libkrb5-3 amd64 1.20.1-2+deb12u5 [332 kB]
+#6 5.914 Get:10 http://deb.debian.org/debian bookworm/main amd64 libgssapi-krb5-2 amd64 1.20.1-2+deb12u5 [135 kB]
+#6 5.930 Get:11 http://deb.debian.org/debian-security bookworm-security/main amd64 libsasl2-modules-db amd64 2.1.28+dfsg-10+deb12u1 [20.5 kB]
+#6 5.932 Get:12 http://deb.debian.org/debian-security bookworm-security/main amd64 libsasl2-2 amd64 2.1.28+dfsg-10+deb12u1 [59.9 kB]
+#6 5.945 Get:13 http://deb.debian.org/debian bookworm/main amd64 libldap-2.5-0 amd64 2.5.13+dfsg-5 [183 kB]
+#6 5.972 Get:14 http://deb.debian.org/debian bookworm/main amd64 libnghttp2-14 amd64 1.52.0-1+deb12u3 [72.4 kB]
+#6 5.981 Get:15 http://deb.debian.org/debian bookworm/main amd64 libpsl5 amd64 0.21.2-1 [58.7 kB]
+#6 5.999 Get:16 http://deb.debian.org/debian bookworm/main amd64 librtmp1 amd64 2.4+20151223.gitfa8646d.1-2+b2 [60.8 kB]
+#6 6.007 Get:17 http://deb.debian.org/debian-security bookworm-security/main amd64 libssh2-1 amd64 1.10.0-3+deb12u1 [176 kB]
+#6 6.087 Get:18 http://deb.debian.org/debian bookworm/main amd64 libcurl4 amd64 7.88.1-10+deb12u15 [392 kB]
+#6 6.155 Get:19 http://deb.debian.org/debian bookworm/main amd64 curl amd64 7.88.1-10+deb12u15 [316 kB]
+#6 6.198 Get:20 http://deb.debian.org/debian bookworm/main amd64 libldap-common all 2.5.13+dfsg-5 [29.3 kB]
+#6 6.216 Get:21 http://deb.debian.org/debian-security bookworm-security/main amd64 libsasl2-modules amd64 2.1.28+dfsg-10+deb12u1 [66.9 kB]
+#6 6.229 Get:22 http://deb.debian.org/debian bookworm/main amd64 publicsuffix all 20230209.2326-1 [126 kB]
+#6 6.552 debconf: delaying package configuration, since apt-utils is not installed
+#6 6.616 Fetched 6132 kB in 3s (2088 kB/s)
+#6 6.704 Selecting previously unselected package libssl3:amd64.
+#6 6.704 (Reading database ...
+(Reading database ... 5%
+(Reading database ... 10%
+(Reading database ... 15%
+(Reading database ... 20%
+(Reading database ... 25%
+(Reading database ... 30%
+(Reading database ... 35%
+(Reading database ... 40%
+(Reading database ... 45%
+(Reading database ... 50%
+(Reading database ... 55%
+(Reading database ... 60%
+(Reading database ... 65%
+(Reading database ... 70%
+(Reading database ... 75%
+(Reading database ... 80%
+(Reading database ... 85%
+(Reading database ... 90%
+(Reading database ... 95%
+(Reading database ... 100%
+(Reading database ... 6096 files and directories currently installed.)
+#6 6.728 Preparing to unpack .../00-libssl3_3.0.22-1~deb12u2_amd64.deb ...
+#6 6.766 Unpacking libssl3:amd64 (3.0.22-1~deb12u2) ...
+#6 7.483 Selecting previously unselected package openssl.
+#6 7.485 Preparing to unpack .../01-openssl_3.0.22-1~deb12u2_amd64.deb ...
+#6 7.532 Unpacking openssl (3.0.22-1~deb12u2) ...
+#6 8.174 Selecting previously unselected package ca-certificates.
+#6 8.176 Preparing to unpack .../02-ca-certificates_20250419~deb12u2_all.deb ...
+#6 8.223 Unpacking ca-certificates (20250419~deb12u2) ...
+#6 8.627 Selecting previously unselected package krb5-locales.
+#6 8.629 Preparing to unpack .../03-krb5-locales_1.20.1-2+deb12u5_all.deb ...
+#6 8.667 Unpacking krb5-locales (1.20.1-2+deb12u5) ...
+#6 9.009 Selecting previously unselected package libbrotli1:amd64.
+#6 9.012 Preparing to unpack .../04-libbrotli1_1.0.9-2+deb12u1_amd64.deb ...
+#6 9.058 Unpacking libbrotli1:amd64 (1.0.9-2+deb12u1) ...
+#6 9.538 Selecting previously unselected package libkrb5support0:amd64.
+#6 9.540 Preparing to unpack .../05-libkrb5support0_1.20.1-2+deb12u5_amd64.deb ...
+#6 9.587 Unpacking libkrb5support0:amd64 (1.20.1-2+deb12u5) ...
+#6 9.945 Selecting previously unselected package libk5crypto3:amd64.
+#6 9.946 Preparing to unpack .../06-libk5crypto3_1.20.1-2+deb12u5_amd64.deb ...
+#6 9.994 Unpacking libk5crypto3:amd64 (1.20.1-2+deb12u5) ...
+#6 10.33 Selecting previously unselected package libkeyutils1:amd64.
+#6 10.33 Preparing to unpack .../07-libkeyutils1_1.6.3-2_amd64.deb ...
+#6 10.37 Unpacking libkeyutils1:amd64 (1.6.3-2) ...
+#6 10.68 Selecting previously unselected package libkrb5-3:amd64.
+#6 10.68 Preparing to unpack .../08-libkrb5-3_1.20.1-2+deb12u5_amd64.deb ...
+#6 10.73 Unpacking libkrb5-3:amd64 (1.20.1-2+deb12u5) ...
+#6 11.15 Selecting previously unselected package libgssapi-krb5-2:amd64.
+#6 11.16 Preparing to unpack .../09-libgssapi-krb5-2_1.20.1-2+deb12u5_amd64.deb ...
+#6 11.19 Unpacking libgssapi-krb5-2:amd64 (1.20.1-2+deb12u5) ...
+#6 11.47 Selecting previously unselected package libsasl2-modules-db:amd64.
+#6 11.47 Preparing to unpack .../10-libsasl2-modules-db_2.1.28+dfsg-10+deb12u1_amd64.deb ...
+#6 11.52 Unpacking libsasl2-modules-db:amd64 (2.1.28+dfsg-10+deb12u1) ...
+#6 11.91 Selecting previously unselected package libsasl2-2:amd64.
+#6 11.91 Preparing to unpack .../11-libsasl2-2_2.1.28+dfsg-10+deb12u1_amd64.deb ...
+#6 11.96 Unpacking libsasl2-2:amd64 (2.1.28+dfsg-10+deb12u1) ...
+#6 12.30 Selecting previously unselected package libldap-2.5-0:amd64.
+#6 12.30 Preparing to unpack .../12-libldap-2.5-0_2.5.13+dfsg-5_amd64.deb ...
+#6 12.35 Unpacking libldap-2.5-0:amd64 (2.5.13+dfsg-5) ...
+#6 12.72 Selecting previously unselected package libnghttp2-14:amd64.
+#6 12.72 Preparing to unpack .../13-libnghttp2-14_1.52.0-1+deb12u3_amd64.deb ...
+#6 12.78 Unpacking libnghttp2-14:amd64 (1.52.0-1+deb12u3) ...
+#6 13.09 Selecting previously unselected package libpsl5:amd64.
+#6 13.09 Preparing to unpack .../14-libpsl5_0.21.2-1_amd64.deb ...
+#6 13.14 Unpacking libpsl5:amd64 (0.21.2-1) ...
+#6 13.49 Selecting previously unselected package librtmp1:amd64.
+#6 13.49 Preparing to unpack .../15-librtmp1_2.4+20151223.gitfa8646d.1-2+b2_amd64.deb ...
+#6 13.54 Unpacking librtmp1:amd64 (2.4+20151223.gitfa8646d.1-2+b2) ...
+#6 13.88 Selecting previously unselected package libssh2-1:amd64.
+#6 13.89 Preparing to unpack .../16-libssh2-1_1.10.0-3+deb12u1_amd64.deb ...
+#6 13.92 Unpacking libssh2-1:amd64 (1.10.0-3+deb12u1) ...
+#6 14.28 Selecting previously unselected package libcurl4:amd64.
+#6 14.28 Preparing to unpack .../17-libcurl4_7.88.1-10+deb12u15_amd64.deb ...
+#6 14.34 Unpacking libcurl4:amd64 (7.88.1-10+deb12u15) ...
+#6 14.66 Selecting previously unselected package curl.
+#6 14.66 Preparing to unpack .../18-curl_7.88.1-10+deb12u15_amd64.deb ...
+#6 14.69 Unpacking curl (7.88.1-10+deb12u15) ...
+#6 15.02 Selecting previously unselected package libldap-common.
+#6 15.02 Preparing to unpack .../19-libldap-common_2.5.13+dfsg-5_all.deb ...
+#6 15.07 Unpacking libldap-common (2.5.13+dfsg-5) ...
+#6 15.42 Selecting previously unselected package libsasl2-modules:amd64.
+#6 15.42 Preparing to unpack .../20-libsasl2-modules_2.1.28+dfsg-10+deb12u1_amd64.deb ...
+#6 15.47 Unpacking libsasl2-modules:amd64 (2.1.28+dfsg-10+deb12u1) ...
+#6 15.59 Selecting previously unselected package publicsuffix.
+#6 15.59 Preparing to unpack .../21-publicsuffix_20230209.2326-1_all.deb ...
+#6 15.61 Unpacking publicsuffix (20230209.2326-1) ...
+#6 15.79 Setting up libkeyutils1:amd64 (1.6.3-2) ...
+#6 16.10 Setting up libpsl5:amd64 (0.21.2-1) ...
+#6 16.15 Setting up libbrotli1:amd64 (1.0.9-2+deb12u1) ...
+#6 16.21 Setting up libssl3:amd64 (3.0.22-1~deb12u2) ...
+#6 16.26 Setting up libnghttp2-14:amd64 (1.52.0-1+deb12u3) ...
+#6 16.31 Setting up krb5-locales (1.20.1-2+deb12u5) ...
+#6 16.36 Setting up libldap-common (2.5.13+dfsg-5) ...
+#6 16.41 Setting up libkrb5support0:amd64 (1.20.1-2+deb12u5) ...
+#6 16.45 Setting up libsasl2-modules-db:amd64 (2.1.28+dfsg-10+deb12u1) ...
+#6 16.48 Setting up librtmp1:amd64 (2.4+20151223.gitfa8646d.1-2+b2) ...
+#6 16.52 Setting up libk5crypto3:amd64 (1.20.1-2+deb12u5) ...
+#6 16.55 Setting up libsasl2-2:amd64 (2.1.28+dfsg-10+deb12u1) ...
+#6 16.59 Setting up libssh2-1:amd64 (1.10.0-3+deb12u1) ...
+#6 16.63 Setting up libkrb5-3:amd64 (1.20.1-2+deb12u5) ...
+#6 16.68 Setting up openssl (3.0.22-1~deb12u2) ...
+#6 16.74 Setting up publicsuffix (20230209.2326-1) ...
+#6 16.78 Setting up libsasl2-modules:amd64 (2.1.28+dfsg-10+deb12u1) ...
+#6 16.83 Setting up libldap-2.5-0:amd64 (2.5.13+dfsg-5) ...
+#6 16.87 Setting up ca-certificates (20250419~deb12u2) ...
+#6 17.08 debconf: unable to initialize frontend: Dialog
+#6 17.08 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#6 17.08 debconf: falling back to frontend: Readline
+#6 17.08 debconf: unable to initialize frontend: Readline
+#6 17.08 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC contains: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.36.0 /usr/local/share/perl/5.36.0 /usr/lib/x86_64-linux-gnu/perl5/5.36 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.36 /usr/share/perl/5.36 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 7.)
+#6 17.08 debconf: falling back to frontend: Teletype
+#6 18.00 Updating certificates in /etc/ssl/certs...
+#6 19.58 148 added, 0 removed; done.
+#6 19.76 Setting up libgssapi-krb5-2:amd64 (1.20.1-2+deb12u5) ...
+#6 19.83 Setting up libcurl4:amd64 (7.88.1-10+deb12u15) ...
+#6 19.95 Setting up curl (7.88.1-10+deb12u15) ...
+#6 20.08 Processing triggers for libc-bin (2.36-9+deb12u14) ...
+#6 20.22 Processing triggers for ca-certificates (20250419~deb12u2) ...
+#6 20.29 Updating certificates in /etc/ssl/certs...
+#6 21.48 0 added, 0 removed; done.
+#6 21.48 Running hooks in /etc/ca-certificates/update.d...
+#6 21.48 done.
+#6 DONE 21.8s
+
+#7 [4/4] RUN rm -rf /var/lib/apt/lists/*
+#7 DONE 1.0s
+
+#8 exporting to image
+#8 exporting layers
+#8 exporting layers 3.5s done
+#8 exporting manifest sha256:124f63e36b1d37f571060afb82e5c8903e5eebe1061318e2cf6d0c43d3615e22
+#8 exporting manifest sha256:124f63e36b1d37f571060afb82e5c8903e5eebe1061318e2cf6d0c43d3615e22 0.2s done
+#8 exporting config sha256:ba8832d9cddb8384867f4251e0eee1a8e9d49292c60c650af9af6f7c104148e1
+#8 exporting config sha256:ba8832d9cddb8384867f4251e0eee1a8e9d49292c60c650af9af6f7c104148e1 0.1s done
+#8 exporting attestation manifest sha256:c7a61872da7ff26ec5b460c53966d105a9d4640bb3fc364f9265017f28336d41
+#8 exporting attestation manifest sha256:c7a61872da7ff26ec5b460c53966d105a9d4640bb3fc364f9265017f28336d41 0.3s done
+#8 exporting manifest list sha256:eb3e9df75d4af6f75ccde32cd9b18058db9970b75179f04fab0f1bc36060057b
+#8 exporting manifest list sha256:eb3e9df75d4af6f75ccde32cd9b18058db9970b75179f04fab0f1bc36060057b 0.1s done
+#8 naming to docker.io/library/curl:gros
+#8 naming to docker.io/library/curl:gros 0.0s done
+#8 unpacking to docker.io/library/curl:gros
+#8 unpacking to docker.io/library/curl:gros 1.4s done
+#8 DONE 6.0s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/fxnvpgx3warjp2kfx2pb5diip
+
+[code=0, secondes=63.633]
+
+$ docker run --rm curl:gros curl --version
+curl 7.88.1 (x86_64-pc-linux-gnu) libcurl/7.88.1 OpenSSL/3.0.22 zlib/1.2.13 brotli/1.0.9 zstd/1.5.4 libidn2/2.3.3 libpsl/0.21.2 (+libidn2/2.3.3) libssh2/1.10.0 nghttp2/1.52.0 librtmp/2.3 OpenLDAP/2.5.13
+Release-Date: 2023-02-20, security patched: 7.88.1-10+deb12u15
+Protocols: dict file ftp ftps gopher gophers http https imap imaps ldap ldaps mqtt pop3 pop3s rtmp rtsp scp sftp smb smbs smtp smtps telnet tftp
+Features: alt-svc AsynchDNS brotli GSS-API HSTS HTTP2 HTTPS-proxy IDN IPv6 Kerberos Largefile libz NTLM NTLM_WB PSL SPNEGO SSL threadsafe TLS-SRP UnixSockets zstd
+
+[code=0, secondes=2.454]
+
+$ docker image inspect --format {{.Size}} curl:gros
+49427039
+
+[code=0, secondes=0.269]
+
+$ docker build --progress=plain -t curl:leger -f Dockerfile.leger .
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile.leger
+#1 transferring dockerfile: 184B 0.0s done
+#1 DONE 0.1s
+
+#2 [internal] load metadata for docker.io/library/debian:bookworm-slim
+#2 DONE 1.1s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B 0.0s done
+#3 DONE 0.1s
+
+#4 [1/2] FROM docker.io/library/debian:bookworm-slim@sha256:e67eeead736ff7bbe258ef088bff683635c561b1fcfefad0806c1df4ab49ce0e
+#4 resolve docker.io/library/debian:bookworm-slim@sha256:e67eeead736ff7bbe258ef088bff683635c561b1fcfefad0806c1df4ab49ce0e 0.1s done
+#4 CACHED
+
+#5 [2/2] RUN apt-get update     && apt-get install -y --no-install-recommends curl     && rm -rf /var/lib/apt/lists/*
+#5 0.954 Get:1 http://deb.debian.org/debian bookworm InRelease [151 kB]
+#5 1.255 Get:2 http://deb.debian.org/debian bookworm-updates InRelease [55.4 kB]
+#5 1.402 Get:3 http://deb.debian.org/debian-security bookworm-security InRelease [34.8 kB]
+#5 1.503 Get:4 http://deb.debian.org/debian bookworm/main amd64 Packages [8790 kB]
+#5 6.217 Get:5 http://deb.debian.org/debian bookworm-updates/main amd64 Packages [6924 B]
+#5 6.593 Get:6 http://deb.debian.org/debian-security bookworm-security/main amd64 Packages [386 kB]
+#5 9.078 Fetched 9425 kB in 8s (1137 kB/s)
+#5 9.078 Reading package lists...
+#5 10.43 Reading package lists...
+#5 11.91 Building dependency tree...
+#5 12.22 Reading state information...
+#5 12.53 The following additional packages will be installed:
+#5 12.53   libbrotli1 libcurl4 libgssapi-krb5-2 libk5crypto3 libkeyutils1 libkrb5-3
+#5 12.53   libkrb5support0 libldap-2.5-0 libnghttp2-14 libpsl5 librtmp1 libsasl2-2
+#5 12.53   libsasl2-modules-db libssh2-1 libssl3
+#5 12.53 Suggested packages:
+#5 12.53   krb5-doc krb5-user
+#5 12.53 Recommended packages:
+#5 12.53   ca-certificates krb5-locales libldap-common publicsuffix libsasl2-modules
+#5 12.76 The following NEW packages will be installed:
+#5 12.76   curl libbrotli1 libcurl4 libgssapi-krb5-2 libk5crypto3 libkeyutils1
+#5 12.76   libkrb5-3 libkrb5support0 libldap-2.5-0 libnghttp2-14 libpsl5 librtmp1
+#5 12.76   libsasl2-2 libsasl2-modules-db libssh2-1 libssl3
+#5 13.25 0 upgraded, 16 newly installed, 0 to remove and 6 not upgraded.
+#5 13.25 Need to get 4243 kB of archives.
+#5 13.25 After this operation, 12.0 MB of additional disk space will be used.
+#5 13.25 Get:1 http://deb.debian.org/debian-security bookworm-security/main amd64 libbrotli1 amd64 1.0.9-2+deb12u1 [275 kB]
+#5 13.83 Get:2 http://deb.debian.org/debian bookworm/main amd64 libkrb5support0 amd64 1.20.1-2+deb12u5 [33.2 kB]
+#5 13.87 Get:3 http://deb.debian.org/debian bookworm/main amd64 libk5crypto3 amd64 1.20.1-2+deb12u5 [79.7 kB]
+#5 14.17 Get:4 http://deb.debian.org/debian bookworm/main amd64 libkeyutils1 amd64 1.6.3-2 [8808 B]
+#5 14.18 Get:5 http://deb.debian.org/debian-security bookworm-security/main amd64 libssl3 amd64 3.0.22-1~deb12u2 [2040 kB]
+#5 15.58 Get:6 http://deb.debian.org/debian bookworm/main amd64 libkrb5-3 amd64 1.20.1-2+deb12u5 [332 kB]
+#5 16.05 Get:7 http://deb.debian.org/debian bookworm/main amd64 libgssapi-krb5-2 amd64 1.20.1-2+deb12u5 [135 kB]
+#5 16.10 Get:8 http://deb.debian.org/debian-security bookworm-security/main amd64 libsasl2-modules-db amd64 2.1.28+dfsg-10+deb12u1 [20.5 kB]
+#5 16.11 Get:9 http://deb.debian.org/debian-security bookworm-security/main amd64 libsasl2-2 amd64 2.1.28+dfsg-10+deb12u1 [59.9 kB]
+#5 16.15 Get:10 http://deb.debian.org/debian bookworm/main amd64 libldap-2.5-0 amd64 2.5.13+dfsg-5 [183 kB]
+#5 16.32 Get:11 http://deb.debian.org/debian bookworm/main amd64 libnghttp2-14 amd64 1.52.0-1+deb12u3 [72.4 kB]
+#5 16.44 Get:12 http://deb.debian.org/debian bookworm/main amd64 libpsl5 amd64 0.21.2-1 [58.7 kB]
+#5 16.51 Get:13 http://deb.debian.org/debian bookworm/main amd64 librtmp1 amd64 2.4+20151223.gitfa8646d.1-2+b2 [60.8 kB]
+#5 16.55 Get:14 http://deb.debian.org/debian-security bookworm-security/main amd64 libssh2-1 amd64 1.10.0-3+deb12u1 [176 kB]
+#5 16.91 Get:15 http://deb.debian.org/debian bookworm/main amd64 libcurl4 amd64 7.88.1-10+deb12u15 [392 kB]
+#5 17.35 Get:16 http://deb.debian.org/debian bookworm/main amd64 curl amd64 7.88.1-10+deb12u15 [316 kB]
+#5 18.13 debconf: delaying package configuration, since apt-utils is not installed
+#5 18.18 Fetched 4243 kB in 5s (849 kB/s)
+#5 18.35 Selecting previously unselected package libbrotli1:amd64.
+#5 18.35 (Reading database ...
+(Reading database ... 5%
+(Reading database ... 10%
+(Reading database ... 15%
+(Reading database ... 20%
+(Reading database ... 25%
+(Reading database ... 30%
+(Reading database ... 35%
+(Reading database ... 40%
+(Reading database ... 45%
+(Reading database ... 50%
+(Reading database ... 55%
+(Reading database ... 60%
+(Reading database ... 65%
+(Reading database ... 70%
+(Reading database ... 75%
+(Reading database ... 80%
+(Reading database ... 85%
+(Reading database ... 90%
+(Reading database ... 95%
+(Reading database ... 100%
+(Reading database ... 6096 files and directories currently installed.)
+#5 18.38 Preparing to unpack .../00-libbrotli1_1.0.9-2+deb12u1_amd64.deb ...
+#5 18.63 Unpacking libbrotli1:amd64 (1.0.9-2+deb12u1) ...
+#5 19.05 Selecting previously unselected package libkrb5support0:amd64.
+#5 19.05 Preparing to unpack .../01-libkrb5support0_1.20.1-2+deb12u5_amd64.deb ...
+#5 19.11 Unpacking libkrb5support0:amd64 (1.20.1-2+deb12u5) ...
+#5 19.45 Selecting previously unselected package libk5crypto3:amd64.
+#5 19.45 Preparing to unpack .../02-libk5crypto3_1.20.1-2+deb12u5_amd64.deb ...
+#5 19.52 Unpacking libk5crypto3:amd64 (1.20.1-2+deb12u5) ...
+#5 19.91 Selecting previously unselected package libkeyutils1:amd64.
+#5 19.91 Preparing to unpack .../03-libkeyutils1_1.6.3-2_amd64.deb ...
+#5 19.96 Unpacking libkeyutils1:amd64 (1.6.3-2) ...
+#5 20.27 Selecting previously unselected package libssl3:amd64.
+#5 20.27 Preparing to unpack .../04-libssl3_3.0.22-1~deb12u2_amd64.deb ...
+#5 20.32 Unpacking libssl3:amd64 (3.0.22-1~deb12u2) ...
+#5 20.98 Selecting previously unselected package libkrb5-3:amd64.
+#5 20.98 Preparing to unpack .../05-libkrb5-3_1.20.1-2+deb12u5_amd64.deb ...
+#5 21.03 Unpacking libkrb5-3:amd64 (1.20.1-2+deb12u5) ...
+#5 21.50 Selecting previously unselected package libgssapi-krb5-2:amd64.
+#5 21.50 Preparing to unpack .../06-libgssapi-krb5-2_1.20.1-2+deb12u5_amd64.deb ...
+#5 21.53 Unpacking libgssapi-krb5-2:amd64 (1.20.1-2+deb12u5) ...
+#5 21.84 Selecting previously unselected package libsasl2-modules-db:amd64.
+#5 21.84 Preparing to unpack .../07-libsasl2-modules-db_2.1.28+dfsg-10+deb12u1_amd64.deb ...
+#5 21.89 Unpacking libsasl2-modules-db:amd64 (2.1.28+dfsg-10+deb12u1) ...
+#5 22.26 Selecting previously unselected package libsasl2-2:amd64.
+#5 22.26 Preparing to unpack .../08-libsasl2-2_2.1.28+dfsg-10+deb12u1_amd64.deb ...
+#5 22.32 Unpacking libsasl2-2:amd64 (2.1.28+dfsg-10+deb12u1) ...
+#5 22.67 Selecting previously unselected package libldap-2.5-0:amd64.
+#5 22.67 Preparing to unpack .../09-libldap-2.5-0_2.5.13+dfsg-5_amd64.deb ...
+#5 22.72 Unpacking libldap-2.5-0:amd64 (2.5.13+dfsg-5) ...
+#5 23.09 Selecting previously unselected package libnghttp2-14:amd64.
+#5 23.09 Preparing to unpack .../10-libnghttp2-14_1.52.0-1+deb12u3_amd64.deb ...
+#5 23.15 Unpacking libnghttp2-14:amd64 (1.52.0-1+deb12u3) ...
+#5 23.51 Selecting previously unselected package libpsl5:amd64.
+#5 23.51 Preparing to unpack .../11-libpsl5_0.21.2-1_amd64.deb ...
+#5 23.55 Unpacking libpsl5:amd64 (0.21.2-1) ...
+#5 23.96 Selecting previously unselected package librtmp1:amd64.
+#5 23.96 Preparing to unpack .../12-librtmp1_2.4+20151223.gitfa8646d.1-2+b2_amd64.deb ...
+#5 24.02 Unpacking librtmp1:amd64 (2.4+20151223.gitfa8646d.1-2+b2) ...
+#5 24.40 Selecting previously unselected package libssh2-1:amd64.
+#5 24.40 Preparing to unpack .../13-libssh2-1_1.10.0-3+deb12u1_amd64.deb ...
+#5 24.44 Unpacking libssh2-1:amd64 (1.10.0-3+deb12u1) ...
+#5 24.68 Selecting previously unselected package libcurl4:amd64.
+#5 24.69 Preparing to unpack .../14-libcurl4_7.88.1-10+deb12u15_amd64.deb ...
+#5 24.73 Unpacking libcurl4:amd64 (7.88.1-10+deb12u15) ...
+#5 25.02 Selecting previously unselected package curl.
+#5 25.02 Preparing to unpack .../15-curl_7.88.1-10+deb12u15_amd64.deb ...
+#5 25.07 Unpacking curl (7.88.1-10+deb12u15) ...
+#5 25.39 Setting up libkeyutils1:amd64 (1.6.3-2) ...
+#5 25.52 Setting up libpsl5:amd64 (0.21.2-1) ...
+#5 25.67 Setting up libbrotli1:amd64 (1.0.9-2+deb12u1) ...
+#5 25.79 Setting up libssl3:amd64 (3.0.22-1~deb12u2) ...
+#5 25.95 Setting up libnghttp2-14:amd64 (1.52.0-1+deb12u3) ...
+#5 26.06 Setting up libkrb5support0:amd64 (1.20.1-2+deb12u5) ...
+#5 26.14 Setting up libsasl2-modules-db:amd64 (2.1.28+dfsg-10+deb12u1) ...
+#5 26.22 Setting up librtmp1:amd64 (2.4+20151223.gitfa8646d.1-2+b2) ...
+#5 26.51 Setting up libk5crypto3:amd64 (1.20.1-2+deb12u5) ...
+#5 26.58 Setting up libsasl2-2:amd64 (2.1.28+dfsg-10+deb12u1) ...
+#5 26.64 Setting up libssh2-1:amd64 (1.10.0-3+deb12u1) ...
+#5 26.70 Setting up libkrb5-3:amd64 (1.20.1-2+deb12u5) ...
+#5 26.77 Setting up libldap-2.5-0:amd64 (2.5.13+dfsg-5) ...
+#5 26.84 Setting up libgssapi-krb5-2:amd64 (1.20.1-2+deb12u5) ...
+#5 26.92 Setting up libcurl4:amd64 (7.88.1-10+deb12u15) ...
+#5 26.98 Setting up curl (7.88.1-10+deb12u15) ...
+#5 27.04 Processing triggers for libc-bin (2.36-9+deb12u14) ...
+#5 DONE 27.3s
+
+#6 exporting to image
+#6 exporting layers
+#6 exporting layers 1.9s done
+#6 exporting manifest sha256:c0295e7171b14d414266df03a8fb1b40a6bafdad5fa85a628995c95d89081d29
+#6 exporting manifest sha256:c0295e7171b14d414266df03a8fb1b40a6bafdad5fa85a628995c95d89081d29 0.2s done
+#6 exporting config sha256:54fe4ad748c8dfd9b01948b14b531fb67a4183e47ae676f88a28dc7130c248d7
+#6 exporting config sha256:54fe4ad748c8dfd9b01948b14b531fb67a4183e47ae676f88a28dc7130c248d7 0.2s done
+#6 exporting attestation manifest sha256:74bc3c064f5914144e276bd91e40b1b99067c8ec0d5e9b766cd9f0d1cfd01209
+#6 exporting attestation manifest sha256:74bc3c064f5914144e276bd91e40b1b99067c8ec0d5e9b766cd9f0d1cfd01209 0.3s done
+#6 exporting manifest list sha256:960611e560d2ce77609f81f205944025f596acb1d05860c33993428de81e0a83
+#6 exporting manifest list sha256:960611e560d2ce77609f81f205944025f596acb1d05860c33993428de81e0a83 0.1s done
+#6 naming to docker.io/library/curl:leger
+#6 naming to docker.io/library/curl:leger 0.0s done
+#6 unpacking to docker.io/library/curl:leger
+#6 unpacking to docker.io/library/curl:leger 0.5s done
+#6 DONE 3.4s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/x8lwo3m9fakww5as3zxyka76s
+
+[code=0, secondes=34.443]
+
+$ docker run --rm curl:leger curl --version
+curl 7.88.1 (x86_64-pc-linux-gnu) libcurl/7.88.1 OpenSSL/3.0.22 zlib/1.2.13 brotli/1.0.9 zstd/1.5.4 libidn2/2.3.3 libpsl/0.21.2 (+libidn2/2.3.3) libssh2/1.10.0 nghttp2/1.52.0 librtmp/2.3 OpenLDAP/2.5.13
+Release-Date: 2023-02-20, security patched: 7.88.1-10+deb12u15
+Protocols: dict file ftp ftps gopher gophers http https imap imaps ldap ldaps mqtt pop3 pop3s rtmp rtsp scp sftp smb smbs smtp smtps telnet tftp
+Features: alt-svc AsynchDNS brotli GSS-API HSTS HTTP2 HTTPS-proxy IDN IPv6 Kerberos Largefile libz NTLM NTLM_WB PSL SPNEGO SSL threadsafe TLS-SRP UnixSockets zstd
+
+[code=0, secondes=2.518]
+
+$ docker image inspect --format {{.Size}} curl:leger
+32875616
+
+[code=0, secondes=0.296]
+
+$ docker images curl
+IMAGE        ID             DISK USAGE   CONTENT SIZE   EXTRA
+curl:gros    eb3e9df75d4a        171MB         49.4MB
+curl:leger   960611e560d2        130MB         32.9MB
+
+[code=0, secondes=0.226]
+
+$ docker history curl:gros
+IMAGE          CREATED              CREATED BY                                      SIZE      COMMENT
+eb3e9df75d4a   48 seconds ago       RUN /bin/sh -c rm -rf /var/lib/apt/lists/* #…   20.5kB    buildkit.dockerfile.v0
+<missing>      49 seconds ago       RUN /bin/sh -c apt-get install -y curl # bui…   16MB      buildkit.dockerfile.v0
+<missing>      About a minute ago   RUN /bin/sh -c apt-get update # buildkit        19.9MB    buildkit.dockerfile.v0
+<missing>      11 days ago          # debian.sh --arch 'amd64' out/ 'bookworm' '…   85.3MB    debuerreotype 0.17
+
+[code=0, secondes=0.181]
+
+$ docker history curl:leger
+IMAGE          CREATED         CREATED BY                                      SIZE      COMMENT
+960611e560d2   8 seconds ago   RUN /bin/sh -c apt-get update     && apt-get…   11.8MB    buildkit.dockerfile.v0
+<missing>      11 days ago     # debian.sh --arch 'amd64' out/ 'bookworm' '…   85.3MB    debuerreotype 0.17
+
+[code=0, secondes=0.164]
+VERIFICATION : Image curl legere plus petite = True
+
+$ docker ps --format "table {{.Names}}	{{.Image}}	{{.Ports}}"
+NAMES                  IMAGE                               PORTS
+api                    api:rapide                          127.0.0.1:3000->3000/tcp
+[code=0, secondes=0.175]
+
+$ docker build --progress=plain -t monsite:1.0 .
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 161B 0.0s done
+#1 DONE 0.1s
+
+#2 [internal] load metadata for docker.io/library/nginx:alpine
+#2 DONE 1.6s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B 0.0s done
+#3 DONE 0.1s
+
+#4 [internal] load build context
+#4 transferring context: 61B 0.0s done
+#4 DONE 0.0s
+
+#5 [1/2] FROM docker.io/library/nginx:alpine@sha256:7fc0fb4af7bf006aeb31aea88069976060f8f0a0a86b667126742cc17f4e31ae
+#5 resolve docker.io/library/nginx:alpine@sha256:7fc0fb4af7bf006aeb31aea88069976060f8f0a0a86b667126742cc17f4e31ae 0.1s done
+#5 DONE 0.1s
+
+#6 [2/2] COPY site/ /usr/share/nginx/html/
+#6 CACHED
+
+#7 exporting to image
+#7 exporting layers 0.0s done
+#7 exporting manifest sha256:8e6386bb07ceba746d087837ddc3962b361299d418ade1b277f3f3148b2c9439 done
+#7 exporting config sha256:1ed03ad363688c99a5aef530ccba72fa30903c4b1aae7406507568fe71903133 done
+#7 exporting attestation manifest sha256:14ec766f28508f1508f85a83d30b8c7592cf6930d3c5b09fad54438797af8c12 0.1s done
+#7 exporting manifest list sha256:7fdfd7fc61a765dd1698d6869d34a0c2c5b41c26ce90a0149e9653e0bc400d4b
+#7 exporting manifest list sha256:7fdfd7fc61a765dd1698d6869d34a0c2c5b41c26ce90a0149e9653e0bc400d4b 0.0s done
+#7 naming to docker.io/library/monsite:1.0 done
+#7 unpacking to docker.io/library/monsite:1.0 0.0s done
+#7 DONE 0.3s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/33frlcy1rincuz70nmooprvd7
+
+[code=0, secondes=3.671]
+
+$ docker run -d --name site -p 127.0.0.1:18080:80 monsite:1.0
+39f3db270bdf823a04c95f4e32a1d874791c14c8309b8a30af617c26dd2b4d8a
+
+[code=0, secondes=1.355]
+VERIFICATION : http://127.0.0.1:18080 HTTP 200 = True
+VERIFICATION : http://127.0.0.1:18080 contient Mon premier Dockerfile = True
+HTTP http://127.0.0.1:18080
+<!DOCTYPE html>
+<html lang="fr">
+  <head><meta charset="utf-8"><title>Mon site</title></head>
+  <body><h1>Mon premier Dockerfile</h1><p>Servi par nginx dans un conteneur.</p></body>
+</html>
+
+
+$ docker image inspect --format "{{json .Config}}" monsite:1.0
+{"ExposedPorts":{"80/tcp":{}},"Env":["PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin","NGINX_VERSION=1.31.10","PKG_RELEASE=1","DYNPKG_RELEASE=1","NJS_VERSION=1.0.2","NJS_RELEASE=1","ACME_VERSION=0.4.2"],"Entrypoint":["/docker-entrypoint.sh"],"Cmd":["nginx","-g","daemon off;"],"WorkingDir":"/","Labels":{"maintainer":"NGINX Docker Maintainers <[adresse email masquee]>","org.opencontainers.image.authors":"Etudiant - TP DevOps"},"StopSignal":"SIGQUIT"}
+
+[code=0, secondes=0.267]
+
+$ docker history monsite:1.0
+IMAGE          CREATED         CREATED BY                                      SIZE      COMMENT
+7fdfd7fc61a7   8 minutes ago   EXPOSE [80/tcp]                                 0B        buildkit.dockerfile.v0
+<missing>      8 minutes ago   COPY site/ /usr/share/nginx/html/ # buildkit    24.6kB    buildkit.dockerfile.v0
+<missing>      8 minutes ago   LABEL org.opencontainers.image.authors=Etudi…   0B        buildkit.dockerfile.v0
+<missing>      10 days ago     RUN /bin/sh -c set -x     && apkArch="$(cat …   52.4MB    buildkit.dockerfile.v0
+<missing>      10 days ago     ENV ACME_VERSION=0.4.2                          0B        buildkit.dockerfile.v0
+<missing>      10 days ago     ENV NJS_RELEASE=1                               0B        buildkit.dockerfile.v0
+<missing>      10 days ago     ENV NJS_VERSION=1.0.2                           0B        buildkit.dockerfile.v0
+<missing>      10 days ago     CMD ["nginx" "-g" "daemon off;"]                0B        buildkit.dockerfile.v0
+<missing>      10 days ago     STOPSIGNAL SIGQUIT                              0B        buildkit.dockerfile.v0
+<missing>      10 days ago     EXPOSE map[80/tcp:{}]                           0B        buildkit.dockerfile.v0
+<missing>      10 days ago     ENTRYPOINT ["/docker-entrypoint.sh"]            0B        buildkit.dockerfile.v0
+<missing>      10 days ago     COPY 30-tune-worker-processes.sh /docker-ent…   16.4kB    buildkit.dockerfile.v0
+<missing>      10 days ago     COPY 20-envsubst-on-templates.sh /docker-ent…   12.3kB    buildkit.dockerfile.v0
+<missing>      10 days ago     COPY 15-local-resolvers.envsh /docker-entryp…   12.3kB    buildkit.dockerfile.v0
+<missing>      10 days ago     COPY 10-listen-on-ipv6-by-default.sh /docker…   12.3kB    buildkit.dockerfile.v0
+<missing>      10 days ago     COPY docker-entrypoint.sh / # buildkit          8.19kB    buildkit.dockerfile.v0
+<missing>      10 days ago     RUN /bin/sh -c set -x     && addgroup -g 101…   11.9MB    buildkit.dockerfile.v0
+<missing>      10 days ago     ENV DYNPKG_RELEASE=1                            0B        buildkit.dockerfile.v0
+<missing>      10 days ago     ENV PKG_RELEASE=1                               0B        buildkit.dockerfile.v0
+<missing>      10 days ago     ENV NGINX_VERSION=1.31.10                       0B        buildkit.dockerfile.v0
+<missing>      10 days ago     LABEL maintainer=NGINX Docker Maintainers <d…   0B        buildkit.dockerfile.v0
+<missing>      4 weeks ago     CMD ["/bin/sh"]                                 0B        buildkit.dockerfile.v0
+<missing>      4 weeks ago     ADD alpine-minirootfs-3.24.4-x86_64.tar.gz /…   9.09MB    buildkit.dockerfile.v0
+
+[code=0, secondes=0.178]
+
+$ docker rm -f site
+site
+
+[code=0, secondes=1.337]
+
+$ docker build --progress=plain -t monsite:sans-expose -f Dockerfile.sans-expose .
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile.sans-expose
+#1 transferring dockerfile: 163B 0.0s done
+#1 DONE 0.1s
+
+#2 [internal] load metadata for docker.io/library/nginx:alpine
+#2 DONE 0.4s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 transferring context: 61B 0.0s done
+#4 DONE 0.0s
+
+#5 [1/2] FROM docker.io/library/nginx:alpine@sha256:7fc0fb4af7bf006aeb31aea88069976060f8f0a0a86b667126742cc17f4e31ae
+#5 resolve docker.io/library/nginx:alpine@sha256:7fc0fb4af7bf006aeb31aea88069976060f8f0a0a86b667126742cc17f4e31ae 0.1s done
+#5 DONE 0.1s
+
+#6 [2/2] COPY site/ /usr/share/nginx/html/
+#6 CACHED
+
+#7 exporting to image
+#7 exporting layers 0.0s done
+#7 exporting manifest sha256:448c4437bb74b2d68c52dff1225fc1a2f4149085d0d215a76ffd6c2c5e720729 0.0s done
+#7 exporting config sha256:d7f3112278f78de72124db027bfaff7c4b47e2475fde7b62988ec1af2818754f
+#7 exporting config sha256:d7f3112278f78de72124db027bfaff7c4b47e2475fde7b62988ec1af2818754f 0.0s done
+#7 exporting attestation manifest sha256:c4e4de609d2d651eb3e10c2fe2b780024e8e111af71563c4cbfa1e2e205afd2e 0.1s done
+#7 exporting manifest list sha256:bba4facb2d6734f0545e8680e028372985830c8b868e236600143456471f2084
+#7 exporting manifest list sha256:bba4facb2d6734f0545e8680e028372985830c8b868e236600143456471f2084 0.0s done
+#7 naming to docker.io/library/monsite:sans-expose done
+#7 unpacking to docker.io/library/monsite:sans-expose 0.0s done
+#7 DONE 0.5s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/vnyctea3ej4dd66uw2q92hfyt
+
+[code=0, secondes=2.441]
+
+$ docker run -d --name site -p 127.0.0.1:18080:80 monsite:sans-expose
+cc6495edcf9ad2c46e7032e6849afb20d27a16711a8bc071f823a2d2064c7308
+
+[code=0, secondes=1.089]
+VERIFICATION : http://127.0.0.1:18080 HTTP 200 = True
+VERIFICATION : http://127.0.0.1:18080 contient Mon premier Dockerfile = True
+HTTP http://127.0.0.1:18080
+<!DOCTYPE html>
+<html lang="fr">
+  <head><meta charset="utf-8"><title>Mon site</title></head>
+  <body><h1>Mon premier Dockerfile</h1><p>Servi par nginx dans un conteneur.</p></body>
+</html>
+
+
+$ docker rm -f site
+site
+
+[code=0, secondes=1.037]
+
+$ docker run -d --name site -p 127.0.0.1:8082:80 monsite:1.0
+bb78f2cac8865c4a1ef52c82496504b000c3d7dcaad064bc8ec35364aa962e2d
+
+[code=0, secondes=0.954]
+VERIFICATION : http://127.0.0.1:8082 HTTP 200 = True
+VERIFICATION : http://127.0.0.1:8082 contient Mon premier Dockerfile = True
+HTTP http://127.0.0.1:8082
+<!DOCTYPE html>
+<html lang="fr">
+  <head><meta charset="utf-8"><title>Mon site</title></head>
+  <body><h1>Mon premier Dockerfile</h1><p>Servi par nginx dans un conteneur.</p></body>
+</html>
+
+
+$ docker ps --format "table {{.Names}}	{{.Image}}	{{.Ports}}"
+NAMES                  IMAGE                               PORTS
+site                   monsite:1.0                         127.0.0.1:8082->80/tcp
+api                    api:rapide                          127.0.0.1:3000->3000/tcp
+[code=0, secondes=0.174]
