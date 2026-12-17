@@ -1,0 +1,1132 @@
+$ docker buildx imagetools inspect mohcinekh2003/monsite:1.0
+ERROR: docker.io/mohcinekh2003/monsite:1.0: not found
+
+[code=1, secondes=1.751]
+
+$ docker image inspect monsite:1.0
+[
+    {
+        "Id": "sha256:c170561e3b5d91d21b8c94f70767492649e5d7235073b56741c4b7a8250b98a9",
+        "RepoTags": [
+            "monsite:1.0"
+        ],
+        "RepoDigests": [
+            "monsite@sha256:c170561e3b5d91d21b8c94f70767492649e5d7235073b56741c4b7a8250b98a9"
+        ],
+        "Comment": "buildkit.dockerfile.v0",
+        "Created": "2026-12-04T10:05:46.63554812Z",
+        "Config": {
+            "ExposedPorts": {
+                "80/tcp": {}
+            },
+            "Env": [
+                "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "NGINX_VERSION=1.31.10",
+                "PKG_RELEASE=1",
+                "DYNPKG_RELEASE=1",
+                "NJS_VERSION=1.0.2",
+                "NJS_RELEASE=1",
+                "ACME_VERSION=0.4.2"
+            ],
+            "Entrypoint": [
+                "/docker-entrypoint.sh"
+            ],
+            "Cmd": [
+                "nginx",
+                "-g",
+                "daemon off;"
+            ],
+            "WorkingDir": "/",
+            "Labels": {
+                "maintainer": "NGINX Docker Maintainers <docker-maint@nginx.com>",
+                "org.opencontainers.image.authors": "Etudiant - TP DevOps"
+            },
+            "StopSignal": "SIGQUIT"
+        },
+        "Architecture": "amd64",
+        "Os": "linux",
+        "Size": 28828644,
+        "RootFS": {
+            "Type": "layers",
+            "Layers": [
+                "sha256:75f1d9657d880da5f75298e8f40e9928bb6e260c50d26f97af196845307e3064",
+                "sha256:7b509fab0a065fedb23ce05f7e13da17d618cd87a43369709320acc99fab18d5",
+                "sha256:a9768a6be580eaee2aa274da0a8e713daf457138340a9e92c0cfd8e41951c982",
+                "sha256:03364f0306f99a8ce28c4b94edf74344ff27b8f56cec777cfd436d1d7019df1a",
+                "sha256:a0105343f02a013c3ba962fdf135e12060e0a6f64f1e723dc83cb5bb26671bd8",
+                "sha256:2077182dcb7653e28c1eef497ca1dc0d0bd9929ed505ee51b7bd5bf0f3b43e84",
+                "sha256:c08b37398206f1fc11859751b4eb455d4139944037d2520c39f23afa93075810",
+                "sha256:1a8a878700dfcf8e5d1908e2dee000304bf5ea2e8b8561a052f8cd62af3b81ed",
+                "sha256:0546e16aa6f0ba29a95d418900b9455ab8e5215002715639164bf33ea3ae6736"
+            ]
+        },
+        "Metadata": {
+            "LastTagTime": "2026-12-04T19:12:16.26176377Z"
+        },
+        "Descriptor": {
+            "mediaType": "application/vnd.oci.image.index.v1+json",
+            "digest": "sha256:c170561e3b5d91d21b8c94f70767492649e5d7235073b56741c4b7a8250b98a9",
+            "size": 856
+        },
+        "Identity": {
+            "Build": [
+                {
+                    "Ref": "t5jx6oeu41e0v90hlzrh3nuk5",
+                    "CreatedAt": "2026-12-04T19:12:16.306318286Z"
+                }
+            ]
+        }
+    }
+]
+
+[code=0, secondes=0.252]
+
+$ docker tag monsite:1.0 mohcinekh2003/monsite:1.0
+
+[code=0, secondes=0.248]
+
+$ docker push mohcinekh2003/monsite:1.0
+The push refers to repository [docker.io/mohcinekh2003/monsite]
+8ade728bdb04: Waiting
+7cc3791cdd43: Waiting
+881fc932939e: Waiting
+e9820988621b: Waiting
+85b05bfd25bc: Waiting
+96001c9779a1: Waiting
+3623869d224d: Waiting
+272cbe758287: Waiting
+e5f8fe67c1e1: Waiting
+fbbe454312b9: Waiting
+3623869d224d: Waiting
+272cbe758287: Waiting
+e5f8fe67c1e1: Waiting
+fbbe454312b9: Waiting
+8ade728bdb04: Waiting
+7cc3791cdd43: Waiting
+881fc932939e: Waiting
+e9820988621b: Waiting
+85b05bfd25bc: Waiting
+96001c9779a1: Waiting
+3623869d224d: Waiting
+272cbe758287: Waiting
+e5f8fe67c1e1: Waiting
+fbbe454312b9: Waiting
+8ade728bdb04: Waiting
+7cc3791cdd43: Waiting
+881fc932939e: Waiting
+e9820988621b: Waiting
+85b05bfd25bc: Waiting
+96001c9779a1: Waiting
+fbbe454312b9: Waiting
+8ade728bdb04: Waiting
+7cc3791cdd43: Waiting
+881fc932939e: Waiting
+e9820988621b: Waiting
+85b05bfd25bc: Waiting
+96001c9779a1: Waiting
+3623869d224d: Waiting
+272cbe758287: Waiting
+e5f8fe67c1e1: Waiting
+e9820988621b: Waiting
+85b05bfd25bc: Waiting
+96001c9779a1: Waiting
+3623869d224d: Waiting
+272cbe758287: Waiting
+e5f8fe67c1e1: Waiting
+fbbe454312b9: Waiting
+8ade728bdb04: Waiting
+7cc3791cdd43: Waiting
+881fc932939e: Waiting
+272cbe758287: Waiting
+e5f8fe67c1e1: Waiting
+fbbe454312b9: Waiting
+8ade728bdb04: Waiting
+7cc3791cdd43: Waiting
+881fc932939e: Waiting
+e9820988621b: Waiting
+85b05bfd25bc: Waiting
+96001c9779a1: Waiting
+3623869d224d: Waiting
+272cbe758287: Waiting
+e5f8fe67c1e1: Waiting
+fbbe454312b9: Waiting
+8ade728bdb04: Waiting
+7cc3791cdd43: Waiting
+881fc932939e: Waiting
+e9820988621b: Waiting
+85b05bfd25bc: Waiting
+96001c9779a1: Waiting
+3623869d224d: Waiting
+e5f8fe67c1e1: Waiting
+fbbe454312b9: Waiting
+8ade728bdb04: Waiting
+7cc3791cdd43: Waiting
+881fc932939e: Waiting
+e9820988621b: Waiting
+85b05bfd25bc: Waiting
+96001c9779a1: Waiting
+3623869d224d: Waiting
+272cbe758287: Waiting
+e5f8fe67c1e1: Waiting
+fbbe454312b9: Waiting
+8ade728bdb04: Waiting
+7cc3791cdd43: Waiting
+881fc932939e: Waiting
+e9820988621b: Waiting
+85b05bfd25bc: Waiting
+96001c9779a1: Waiting
+3623869d224d: Waiting
+272cbe758287: Waiting
+85b05bfd25bc: Waiting
+96001c9779a1: Waiting
+3623869d224d: Waiting
+272cbe758287: Waiting
+e5f8fe67c1e1: Waiting
+fbbe454312b9: Waiting
+8ade728bdb04: Waiting
+7cc3791cdd43: Waiting
+881fc932939e: Waiting
+e9820988621b: Waiting
+8ade728bdb04: Waiting
+7cc3791cdd43: Waiting
+881fc932939e: Waiting
+e9820988621b: Waiting
+85b05bfd25bc: Waiting
+96001c9779a1: Waiting
+3623869d224d: Waiting
+272cbe758287: Waiting
+e5f8fe67c1e1: Waiting
+fbbe454312b9: Waiting
+8ade728bdb04: Waiting
+7cc3791cdd43: Waiting
+881fc932939e: Waiting
+e9820988621b: Waiting
+85b05bfd25bc: Waiting
+96001c9779a1: Waiting
+3623869d224d: Waiting
+272cbe758287: Waiting
+e5f8fe67c1e1: Waiting
+fbbe454312b9: Waiting
+881fc932939e: Waiting
+e9820988621b: Waiting
+85b05bfd25bc: Waiting
+96001c9779a1: Waiting
+3623869d224d: Waiting
+272cbe758287: Waiting
+e5f8fe67c1e1: Waiting
+fbbe454312b9: Waiting
+8ade728bdb04: Waiting
+7cc3791cdd43: Waiting
+8ade728bdb04: Waiting
+7cc3791cdd43: Waiting
+881fc932939e: Waiting
+e9820988621b: Waiting
+85b05bfd25bc: Waiting
+96001c9779a1: Waiting
+3623869d224d: Waiting
+272cbe758287: Waiting
+e5f8fe67c1e1: Waiting
+fbbe454312b9: Waiting
+7cc3791cdd43: Waiting
+881fc932939e: Waiting
+e9820988621b: Waiting
+85b05bfd25bc: Waiting
+96001c9779a1: Waiting
+3623869d224d: Waiting
+272cbe758287: Waiting
+e5f8fe67c1e1: Waiting
+fbbe454312b9: Waiting
+8ade728bdb04: Waiting
+fbbe454312b9: Waiting
+8ade728bdb04: Waiting
+7cc3791cdd43: Waiting
+881fc932939e: Waiting
+e9820988621b: Waiting
+96001c9779a1: Waiting
+3623869d224d: Waiting
+272cbe758287: Waiting
+881fc932939e: Waiting
+881fc932939e: Waiting
+881fc932939e: Waiting
+881fc932939e: Waiting
+881fc932939e: Waiting
+881fc932939e: Waiting
+85b05bfd25bc: Pushed
+3623869d224d: Pushed
+881fc932939e: Waiting
+e9820988621b: Pushed
+96001c9779a1: Pushed
+fbbe454312b9: Pushed
+8ade728bdb04: Pushed
+7cc3791cdd43: Pushed
+881fc932939e: Mounted from timescale/timescaledb
+272cbe758287: Pushed
+e5f8fe67c1e1: Pushed
+1.0: digest: sha256:c170561e3b5d91d21b8c94f70767492649e5d7235073b56741c4b7a8250b98a9 size: 856
+
+[code=0, secondes=9.846]
+
+$ docker buildx imagetools inspect mohcinekh2003/monsite:1.0
+Name:      docker.io/mohcinekh2003/monsite:1.0
+MediaType: application/vnd.oci.image.index.v1+json
+Digest:    sha256:c170561e3b5d91d21b8c94f70767492649e5d7235073b56741c4b7a8250b98a9
+
+Manifests:
+  Name:        docker.io/mohcinekh2003/monsite:1.0@sha256:8e6386bb07ceba746d087837ddc3962b361299d418ade1b277f3f3148b2c9439
+  MediaType:   application/vnd.oci.image.manifest.v1+json
+  Platform:    linux/amd64
+
+  Name:        docker.io/mohcinekh2003/monsite:1.0@sha256:b39a7ca80b2b668fbd9a3dad25ac305bb80bfbb8899d1984ddc8fb9a24d48b52
+  MediaType:   application/vnd.oci.image.manifest.v1+json
+  Platform:    unknown/unknown
+  Annotations:
+    vnd.docker.reference.type:   attestation-manifest
+    vnd.docker.reference.digest: sha256:8e6386bb07ceba746d087837ddc3962b361299d418ade1b277f3f3148b2c9439
+
+[code=0, secondes=1.859]
+
+$ docker rmi mohcinekh2003/monsite:1.0
+Untagged: mohcinekh2003/monsite:1.0
+
+[code=0, secondes=0.186]
+
+$ docker pull mohcinekh2003/monsite:1.0
+1.0: Pulling from mohcinekh2003/monsite
+Digest: sha256:c170561e3b5d91d21b8c94f70767492649e5d7235073b56741c4b7a8250b98a9
+Status: Downloaded newer image for mohcinekh2003/monsite:1.0
+docker.io/mohcinekh2003/monsite:1.0
+
+[code=0, secondes=3.03]
+
+$ docker image inspect mohcinekh2003/monsite:1.0
+[
+    {
+        "Id": "sha256:c170561e3b5d91d21b8c94f70767492649e5d7235073b56741c4b7a8250b98a9",
+        "RepoTags": [
+            "monsite:1.0",
+            "mohcinekh2003/monsite:1.0"
+        ],
+        "RepoDigests": [
+            "monsite@sha256:c170561e3b5d91d21b8c94f70767492649e5d7235073b56741c4b7a8250b98a9",
+            "mohcinekh2003/monsite@sha256:c170561e3b5d91d21b8c94f70767492649e5d7235073b56741c4b7a8250b98a9"
+        ],
+        "Comment": "buildkit.dockerfile.v0",
+        "Created": "2026-12-04T10:05:46.63554812Z",
+        "Config": {
+            "ExposedPorts": {
+                "80/tcp": {}
+            },
+            "Env": [
+                "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "NGINX_VERSION=1.31.10",
+                "PKG_RELEASE=1",
+                "DYNPKG_RELEASE=1",
+                "NJS_VERSION=1.0.2",
+                "NJS_RELEASE=1",
+                "ACME_VERSION=0.4.2"
+            ],
+            "Entrypoint": [
+                "/docker-entrypoint.sh"
+            ],
+            "Cmd": [
+                "nginx",
+                "-g",
+                "daemon off;"
+            ],
+            "WorkingDir": "/",
+            "Labels": {
+                "maintainer": "NGINX Docker Maintainers <docker-maint@nginx.com>",
+                "org.opencontainers.image.authors": "Etudiant - TP DevOps"
+            },
+            "StopSignal": "SIGQUIT"
+        },
+        "Architecture": "amd64",
+        "Os": "linux",
+        "Size": 28828644,
+        "RootFS": {
+            "Type": "layers",
+            "Layers": [
+                "sha256:75f1d9657d880da5f75298e8f40e9928bb6e260c50d26f97af196845307e3064",
+                "sha256:7b509fab0a065fedb23ce05f7e13da17d618cd87a43369709320acc99fab18d5",
+                "sha256:a9768a6be580eaee2aa274da0a8e713daf457138340a9e92c0cfd8e41951c982",
+                "sha256:03364f0306f99a8ce28c4b94edf74344ff27b8f56cec777cfd436d1d7019df1a",
+                "sha256:a0105343f02a013c3ba962fdf135e12060e0a6f64f1e723dc83cb5bb26671bd8",
+                "sha256:2077182dcb7653e28c1eef497ca1dc0d0bd9929ed505ee51b7bd5bf0f3b43e84",
+                "sha256:c08b37398206f1fc11859751b4eb455d4139944037d2520c39f23afa93075810",
+                "sha256:1a8a878700dfcf8e5d1908e2dee000304bf5ea2e8b8561a052f8cd62af3b81ed",
+                "sha256:0546e16aa6f0ba29a95d418900b9455ab8e5215002715639164bf33ea3ae6736"
+            ]
+        },
+        "Metadata": {
+            "LastTagTime": "2026-12-17T20:31:36.983626982Z"
+        },
+        "Descriptor": {
+            "mediaType": "application/vnd.oci.image.index.v1+json",
+            "digest": "sha256:c170561e3b5d91d21b8c94f70767492649e5d7235073b56741c4b7a8250b98a9",
+            "size": 856
+        },
+        "Identity": {
+            "Pull": [
+                {
+                    "Repository": "docker.io/mohcinekh2003/monsite"
+                }
+            ],
+            "Build": [
+                {
+                    "Ref": "t5jx6oeu41e0v90hlzrh3nuk5",
+                    "CreatedAt": "2026-12-04T19:12:16.306318286Z"
+                }
+            ]
+        }
+    }
+]
+
+[code=0, secondes=0.428]
+
+$ docker run -d -p 127.0.0.1::80 mohcinekh2003/monsite:1.0
+dd22cf730c5a810fe112ed2a132ce9d66f9d984e58609c26dede2a06eef0011b
+
+[code=0, secondes=1.258]
+
+$ docker port dd22cf730c5a810fe112ed2a132ce9d66f9d984e58609c26dede2a06eef0011b 80/tcp
+127.0.0.1:59326
+
+[code=0, secondes=0.15]
+
+$ docker rm -f dd22cf730c5a810fe112ed2a132ce9d66f9d984e58609c26dede2a06eef0011b
+dd22cf730c5a810fe112ed2a132ce9d66f9d984e58609c26dede2a06eef0011b
+
+[code=0, secondes=1.083]
+
+$ docker buildx imagetools inspect mohcinekh2003/monapp:1.1
+ERROR: docker.io/mohcinekh2003/monapp:1.1: not found
+
+[code=1, secondes=1.627]
+
+$ docker image inspect monapp:1.1
+[
+    {
+        "Id": "sha256:a6afa5019add2b7ea9768fbb9839e22408aa2cea91861123f4636e8f1adf2cbb",
+        "RepoTags": [
+            "api:rapide",
+            "monapp:1.1"
+        ],
+        "RepoDigests": [
+            "api@sha256:a6afa5019add2b7ea9768fbb9839e22408aa2cea91861123f4636e8f1adf2cbb",
+            "monapp@sha256:a6afa5019add2b7ea9768fbb9839e22408aa2cea91861123f4636e8f1adf2cbb"
+        ],
+        "Comment": "buildkit.dockerfile.v0",
+        "Created": "2026-12-04T10:08:21.275831934Z",
+        "Config": {
+            "ExposedPorts": {
+                "3000/tcp": {}
+            },
+            "Env": [
+                "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "NODE_VERSION=20.20.2",
+                "YARN_VERSION=1.22.22"
+            ],
+            "Entrypoint": [
+                "docker-entrypoint.sh"
+            ],
+            "Cmd": [
+                "node",
+                "server.js"
+            ],
+            "WorkingDir": "/app",
+            "ArgsEscaped": true
+        },
+        "Architecture": "amd64",
+        "Os": "linux",
+        "Size": 49874808,
+        "RootFS": {
+            "Type": "layers",
+            "Layers": [
+                "sha256:29df493baa13de438d6d2ece3a8333032e0b7b9b9d8cce4ee82194da255f61e1",
+                "sha256:4983b93ee7967564f02cbf6162b75010ce557404a539fba05ee19a0eae01acbc",
+                "sha256:e10358715ead9b47009dd04bcd77ac1c8e247f7249ab06517ff913c473a8e38e",
+                "sha256:afa543f85b4685a84338df3e2c429edca49bb372b0f49e0c5cc9724c820ad094",
+                "sha256:363090b23f5e506dc4c43488ae4f6dffd865be3843a61561ac75a8262e454f81",
+                "sha256:6be399a908334da53e29d0a355d12d7b1bfce08beacfcdf7e720be6b5ba84f15",
+                "sha256:c91dea0865f58174b059d3f97d516ebfca5c496f5193cd868bef159620973be8",
+                "sha256:2da066a619c6b05799567f60a829f084aa7be6f5c2690e57aaa313ad03f0eb1a"
+            ]
+        },
+        "Metadata": {
+            "LastTagTime": "2026-12-04T19:13:43.037308462Z"
+        },
+        "Descriptor": {
+            "mediaType": "application/vnd.oci.image.index.v1+json",
+            "digest": "sha256:a6afa5019add2b7ea9768fbb9839e22408aa2cea91861123f4636e8f1adf2cbb",
+            "size": 856
+        },
+        "Identity": {
+            "Build": [
+                {
+                    "Ref": "mad5ahzvj775co97kv33bta0o",
+                    "CreatedAt": "2026-12-04T19:12:19.486532164Z"
+                }
+            ]
+        }
+    }
+]
+
+[code=0, secondes=0.197]
+
+$ docker tag monapp:1.1 mohcinekh2003/monapp:1.1
+
+[code=0, secondes=0.206]
+
+$ docker push mohcinekh2003/monapp:1.1
+The push refers to repository [docker.io/mohcinekh2003/monapp]
+2b219d52185f: Waiting
+b2cbbfe903b0: Waiting
+6a0ac1617861: Waiting
+4feea04c1543: Waiting
+1151b15cf729: Waiting
+0d56c13db0dd: Waiting
+fff4e2c1b189: Waiting
+63412b0d50ec: Waiting
+bf2512aec3c3: Waiting
+6a0ac1617861: Waiting
+4feea04c1543: Waiting
+1151b15cf729: Waiting
+0d56c13db0dd: Waiting
+fff4e2c1b189: Waiting
+63412b0d50ec: Waiting
+bf2512aec3c3: Waiting
+2b219d52185f: Waiting
+b2cbbfe903b0: Waiting
+2b219d52185f: Waiting
+b2cbbfe903b0: Waiting
+6a0ac1617861: Waiting
+4feea04c1543: Waiting
+1151b15cf729: Waiting
+0d56c13db0dd: Waiting
+fff4e2c1b189: Waiting
+63412b0d50ec: Waiting
+bf2512aec3c3: Waiting
+63412b0d50ec: Waiting
+bf2512aec3c3: Waiting
+2b219d52185f: Waiting
+b2cbbfe903b0: Waiting
+6a0ac1617861: Waiting
+4feea04c1543: Waiting
+1151b15cf729: Waiting
+0d56c13db0dd: Waiting
+fff4e2c1b189: Waiting
+b2cbbfe903b0: Waiting
+6a0ac1617861: Waiting
+4feea04c1543: Waiting
+1151b15cf729: Waiting
+0d56c13db0dd: Waiting
+fff4e2c1b189: Waiting
+63412b0d50ec: Waiting
+bf2512aec3c3: Waiting
+2b219d52185f: Waiting
+0d56c13db0dd: Waiting
+fff4e2c1b189: Waiting
+63412b0d50ec: Waiting
+bf2512aec3c3: Waiting
+2b219d52185f: Waiting
+b2cbbfe903b0: Waiting
+6a0ac1617861: Waiting
+4feea04c1543: Waiting
+1151b15cf729: Waiting
+2b219d52185f: Waiting
+b2cbbfe903b0: Waiting
+6a0ac1617861: Waiting
+4feea04c1543: Waiting
+1151b15cf729: Waiting
+0d56c13db0dd: Waiting
+fff4e2c1b189: Waiting
+63412b0d50ec: Waiting
+bf2512aec3c3: Waiting
+6a0ac1617861: Waiting
+4feea04c1543: Waiting
+1151b15cf729: Waiting
+0d56c13db0dd: Waiting
+fff4e2c1b189: Waiting
+63412b0d50ec: Waiting
+bf2512aec3c3: Waiting
+2b219d52185f: Waiting
+b2cbbfe903b0: Waiting
+b2cbbfe903b0: Waiting
+6a0ac1617861: Waiting
+4feea04c1543: Waiting
+1151b15cf729: Waiting
+0d56c13db0dd: Waiting
+fff4e2c1b189: Waiting
+63412b0d50ec: Waiting
+bf2512aec3c3: Waiting
+2b219d52185f: Waiting
+63412b0d50ec: Waiting
+bf2512aec3c3: Waiting
+2b219d52185f: Waiting
+b2cbbfe903b0: Waiting
+6a0ac1617861: Waiting
+4feea04c1543: Waiting
+1151b15cf729: Waiting
+0d56c13db0dd: Waiting
+fff4e2c1b189: Waiting
+2b219d52185f: Waiting
+b2cbbfe903b0: Waiting
+6a0ac1617861: Waiting
+4feea04c1543: Waiting
+1151b15cf729: Waiting
+0d56c13db0dd: Waiting
+fff4e2c1b189: Waiting
+63412b0d50ec: Waiting
+bf2512aec3c3: Waiting
+2b219d52185f: Waiting
+b2cbbfe903b0: Waiting
+6a0ac1617861: Waiting
+4feea04c1543: Waiting
+1151b15cf729: Waiting
+0d56c13db0dd: Waiting
+fff4e2c1b189: Waiting
+63412b0d50ec: Waiting
+bf2512aec3c3: Waiting
+4feea04c1543: Waiting
+1151b15cf729: Waiting
+0d56c13db0dd: Waiting
+fff4e2c1b189: Waiting
+63412b0d50ec: Waiting
+bf2512aec3c3: Waiting
+2b219d52185f: Waiting
+b2cbbfe903b0: Waiting
+6a0ac1617861: Waiting
+2b219d52185f: Waiting
+b2cbbfe903b0: Waiting
+6a0ac1617861: Waiting
+4feea04c1543: Waiting
+1151b15cf729: Waiting
+0d56c13db0dd: Waiting
+fff4e2c1b189: Waiting
+63412b0d50ec: Waiting
+bf2512aec3c3: Waiting
+bf2512aec3c3: Waiting
+b2cbbfe903b0: Waiting
+4feea04c1543: Waiting
+1151b15cf729: Waiting
+0d56c13db0dd: Waiting
+63412b0d50ec: Waiting
+63412b0d50ec: Waiting
+bf2512aec3c3: Waiting
+b2cbbfe903b0: Waiting
+4feea04c1543: Waiting
+1151b15cf729: Waiting
+0d56c13db0dd: Waiting
+fff4e2c1b189: Pushed
+bf2512aec3c3: Pushed
+63412b0d50ec: Pushed
+2b219d52185f: Pushed
+1151b15cf729: Pushed
+0d56c13db0dd: Pushed
+b2cbbfe903b0: Pushed
+6a0ac1617861: Pushed
+4feea04c1543: Pushed
+1.1: digest: sha256:a6afa5019add2b7ea9768fbb9839e22408aa2cea91861123f4636e8f1adf2cbb size: 856
+
+[code=0, secondes=17.825]
+
+$ docker buildx imagetools inspect mohcinekh2003/monapp:1.1
+Name:      docker.io/mohcinekh2003/monapp:1.1
+MediaType: application/vnd.oci.image.index.v1+json
+Digest:    sha256:a6afa5019add2b7ea9768fbb9839e22408aa2cea91861123f4636e8f1adf2cbb
+
+Manifests:
+  Name:        docker.io/mohcinekh2003/monapp:1.1@sha256:3c3f9bcd7de821a9da758a5098e20089fcc18bad2dc98e9ba87ccf578d454931
+  MediaType:   application/vnd.oci.image.manifest.v1+json
+  Platform:    linux/amd64
+
+  Name:        docker.io/mohcinekh2003/monapp:1.1@sha256:739cda839583c85fcc44fc0c2d6424669020f04db843210ad6da720c95fb5a04
+  MediaType:   application/vnd.oci.image.manifest.v1+json
+  Platform:    unknown/unknown
+  Annotations:
+    vnd.docker.reference.digest: sha256:3c3f9bcd7de821a9da758a5098e20089fcc18bad2dc98e9ba87ccf578d454931
+    vnd.docker.reference.type:   attestation-manifest
+
+[code=0, secondes=1.894]
+
+$ docker rmi mohcinekh2003/monapp:1.1
+Untagged: mohcinekh2003/monapp:1.1
+
+[code=0, secondes=0.148]
+
+$ docker pull mohcinekh2003/monapp:1.1
+1.1: Pulling from mohcinekh2003/monapp
+Digest: sha256:a6afa5019add2b7ea9768fbb9839e22408aa2cea91861123f4636e8f1adf2cbb
+Status: Downloaded newer image for mohcinekh2003/monapp:1.1
+docker.io/mohcinekh2003/monapp:1.1
+
+[code=0, secondes=2.929]
+
+$ docker image inspect mohcinekh2003/monapp:1.1
+[
+    {
+        "Id": "sha256:a6afa5019add2b7ea9768fbb9839e22408aa2cea91861123f4636e8f1adf2cbb",
+        "RepoTags": [
+            "api:rapide",
+            "monapp:1.1",
+            "mohcinekh2003/monapp:1.1"
+        ],
+        "RepoDigests": [
+            "api@sha256:a6afa5019add2b7ea9768fbb9839e22408aa2cea91861123f4636e8f1adf2cbb",
+            "monapp@sha256:a6afa5019add2b7ea9768fbb9839e22408aa2cea91861123f4636e8f1adf2cbb",
+            "mohcinekh2003/monapp@sha256:a6afa5019add2b7ea9768fbb9839e22408aa2cea91861123f4636e8f1adf2cbb"
+        ],
+        "Comment": "buildkit.dockerfile.v0",
+        "Created": "2026-12-04T10:08:21.275831934Z",
+        "Config": {
+            "ExposedPorts": {
+                "3000/tcp": {}
+            },
+            "Env": [
+                "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "NODE_VERSION=20.20.2",
+                "YARN_VERSION=1.22.22"
+            ],
+            "Entrypoint": [
+                "docker-entrypoint.sh"
+            ],
+            "Cmd": [
+                "node",
+                "server.js"
+            ],
+            "WorkingDir": "/app",
+            "ArgsEscaped": true
+        },
+        "Architecture": "amd64",
+        "Os": "linux",
+        "Size": 49874808,
+        "RootFS": {
+            "Type": "layers",
+            "Layers": [
+                "sha256:29df493baa13de438d6d2ece3a8333032e0b7b9b9d8cce4ee82194da255f61e1",
+                "sha256:4983b93ee7967564f02cbf6162b75010ce557404a539fba05ee19a0eae01acbc",
+                "sha256:e10358715ead9b47009dd04bcd77ac1c8e247f7249ab06517ff913c473a8e38e",
+                "sha256:afa543f85b4685a84338df3e2c429edca49bb372b0f49e0c5cc9724c820ad094",
+                "sha256:363090b23f5e506dc4c43488ae4f6dffd865be3843a61561ac75a8262e454f81",
+                "sha256:6be399a908334da53e29d0a355d12d7b1bfce08beacfcdf7e720be6b5ba84f15",
+                "sha256:c91dea0865f58174b059d3f97d516ebfca5c496f5193cd868bef159620973be8",
+                "sha256:2da066a619c6b05799567f60a829f084aa7be6f5c2690e57aaa313ad03f0eb1a"
+            ]
+        },
+        "Metadata": {
+            "LastTagTime": "2026-12-17T20:32:04.91131421Z"
+        },
+        "Descriptor": {
+            "mediaType": "application/vnd.oci.image.index.v1+json",
+            "digest": "sha256:a6afa5019add2b7ea9768fbb9839e22408aa2cea91861123f4636e8f1adf2cbb",
+            "size": 856
+        },
+        "Identity": {
+            "Pull": [
+                {
+                    "Repository": "docker.io/mohcinekh2003/monapp"
+                }
+            ],
+            "Build": [
+                {
+                    "Ref": "mad5ahzvj775co97kv33bta0o",
+                    "CreatedAt": "2026-12-04T19:12:19.486532164Z"
+                }
+            ]
+        }
+    }
+]
+
+[code=0, secondes=0.308]
+
+$ docker run -d -p 127.0.0.1::3000 mohcinekh2003/monapp:1.1
+b04ce87014e31f14882234c060042d65bc2fd13f61e0b0e5ebcbc15234007fe0
+
+[code=0, secondes=0.921]
+
+$ docker port b04ce87014e31f14882234c060042d65bc2fd13f61e0b0e5ebcbc15234007fe0 3000/tcp
+127.0.0.1:56681
+
+[code=0, secondes=0.126]
+
+$ docker rm -f b04ce87014e31f14882234c060042d65bc2fd13f61e0b0e5ebcbc15234007fe0
+b04ce87014e31f14882234c060042d65bc2fd13f61e0b0e5ebcbc15234007fe0
+
+[code=0, secondes=1.123]
+
+$ docker buildx imagetools inspect mohcinekh2003/nginx-perso:1.0
+ERROR: docker.io/mohcinekh2003/nginx-perso:1.0: not found
+
+[code=1, secondes=1.585]
+
+$ docker image inspect nginx-perso:1.0
+[
+    {
+        "Architecture": "amd64",
+        "Comment": "Page accueil personnalisee - TP DevOps",
+        "Config": {
+            "Cmd": [
+                "nginx",
+                "-g",
+                "daemon off;"
+            ],
+            "Entrypoint": [
+                "/docker-entrypoint.sh"
+            ],
+            "Env": [
+                "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "NGINX_VERSION=1.31.10",
+                "PKG_RELEASE=1",
+                "DYNPKG_RELEASE=1",
+                "NJS_VERSION=1.0.2",
+                "NJS_RELEASE=1",
+                "ACME_VERSION=0.4.2"
+            ],
+            "ExposedPorts": {
+                "80/tcp": {}
+            },
+            "Labels": {
+                "desktop.docker.io/ports.scheme": "v2",
+                "desktop.docker.io/ports/80/tcp": "127.0.0.1:18080",
+                "maintainer": "NGINX Docker Maintainers <docker-maint@nginx.com>"
+            },
+            "StopSignal": "SIGQUIT",
+            "WorkingDir": "/"
+        },
+        "Created": "2026-12-04T10:15:27.98530628Z",
+        "Descriptor": {
+            "digest": "sha256:61b0787e5494f269f9a64d4576e16b76ddfbdd9567131e8e089b01f3f78a2cd7",
+            "mediaType": "application/vnd.oci.image.manifest.v1+json",
+            "size": 2256
+        },
+        "Id": "sha256:61b0787e5494f269f9a64d4576e16b76ddfbdd9567131e8e089b01f3f78a2cd7",
+        "Metadata": {
+            "LastTagTime": "2026-12-04T10:15:28.219991081Z"
+        },
+        "Os": "linux",
+        "Parent": "sha256:7fc0fb4af7bf006aeb31aea88069976060f8f0a0a86b667126742cc17f4e31ae",
+        "RepoDigests": [
+            "nginx-perso@sha256:61b0787e5494f269f9a64d4576e16b76ddfbdd9567131e8e089b01f3f78a2cd7"
+        ],
+        "RepoTags": [
+            "nginx-perso:1.0"
+        ],
+        "RootFS": {
+            "Layers": [
+                "sha256:75f1d9657d880da5f75298e8f40e9928bb6e260c50d26f97af196845307e3064",
+                "sha256:7b509fab0a065fedb23ce05f7e13da17d618cd87a43369709320acc99fab18d5",
+                "sha256:a9768a6be580eaee2aa274da0a8e713daf457138340a9e92c0cfd8e41951c982",
+                "sha256:03364f0306f99a8ce28c4b94edf74344ff27b8f56cec777cfd436d1d7019df1a",
+                "sha256:a0105343f02a013c3ba962fdf135e12060e0a6f64f1e723dc83cb5bb26671bd8",
+                "sha256:2077182dcb7653e28c1eef497ca1dc0d0bd9929ed505ee51b7bd5bf0f3b43e84",
+                "sha256:c08b37398206f1fc11859751b4eb455d4139944037d2520c39f23afa93075810",
+                "sha256:1a8a878700dfcf8e5d1908e2dee000304bf5ea2e8b8561a052f8cd62af3b81ed",
+                "sha256:b10ebfb998a264ff6fc73ec8fe5949a29fe3c16987c8d1db700a733844d509e4"
+            ],
+            "Type": "layers"
+        },
+        "Size": 28828489
+    }
+]
+
+[code=0, secondes=0.183]
+
+$ docker tag nginx-perso:1.0 mohcinekh2003/nginx-perso:1.0
+
+[code=0, secondes=0.154]
+
+$ docker push mohcinekh2003/nginx-perso:1.0
+The push refers to repository [docker.io/mohcinekh2003/nginx-perso]
+5dc594671ddd: Waiting
+272cbe758287: Waiting
+881fc932939e: Waiting
+3623869d224d: Waiting
+e9820988621b: Waiting
+e5f8fe67c1e1: Waiting
+85b05bfd25bc: Waiting
+fbbe454312b9: Waiting
+96001c9779a1: Waiting
+e5f8fe67c1e1: Waiting
+85b05bfd25bc: Waiting
+fbbe454312b9: Waiting
+96001c9779a1: Waiting
+5dc594671ddd: Waiting
+272cbe758287: Waiting
+881fc932939e: Waiting
+3623869d224d: Waiting
+e9820988621b: Waiting
+5dc594671ddd: Waiting
+272cbe758287: Waiting
+881fc932939e: Waiting
+3623869d224d: Waiting
+e9820988621b: Waiting
+e5f8fe67c1e1: Waiting
+85b05bfd25bc: Waiting
+fbbe454312b9: Waiting
+96001c9779a1: Waiting
+272cbe758287: Waiting
+881fc932939e: Waiting
+3623869d224d: Waiting
+e9820988621b: Waiting
+e5f8fe67c1e1: Waiting
+85b05bfd25bc: Waiting
+fbbe454312b9: Waiting
+96001c9779a1: Waiting
+5dc594671ddd: Waiting
+5dc594671ddd: Waiting
+272cbe758287: Waiting
+881fc932939e: Waiting
+3623869d224d: Waiting
+e9820988621b: Waiting
+e5f8fe67c1e1: Waiting
+85b05bfd25bc: Waiting
+fbbe454312b9: Waiting
+96001c9779a1: Waiting
+e5f8fe67c1e1: Waiting
+85b05bfd25bc: Waiting
+fbbe454312b9: Waiting
+96001c9779a1: Waiting
+5dc594671ddd: Waiting
+272cbe758287: Waiting
+881fc932939e: Waiting
+3623869d224d: Waiting
+e9820988621b: Waiting
+5dc594671ddd: Waiting
+272cbe758287: Waiting
+881fc932939e: Waiting
+3623869d224d: Waiting
+e9820988621b: Waiting
+e5f8fe67c1e1: Waiting
+85b05bfd25bc: Waiting
+fbbe454312b9: Waiting
+96001c9779a1: Waiting
+5dc594671ddd: Waiting
+272cbe758287: Waiting
+881fc932939e: Waiting
+3623869d224d: Waiting
+e9820988621b: Waiting
+e5f8fe67c1e1: Waiting
+85b05bfd25bc: Waiting
+fbbe454312b9: Waiting
+96001c9779a1: Waiting
+e9820988621b: Waiting
+e5f8fe67c1e1: Waiting
+85b05bfd25bc: Waiting
+fbbe454312b9: Waiting
+96001c9779a1: Waiting
+5dc594671ddd: Waiting
+272cbe758287: Waiting
+881fc932939e: Waiting
+3623869d224d: Waiting
+85b05bfd25bc: Waiting
+fbbe454312b9: Waiting
+96001c9779a1: Waiting
+5dc594671ddd: Waiting
+272cbe758287: Waiting
+881fc932939e: Waiting
+3623869d224d: Waiting
+e9820988621b: Waiting
+e5f8fe67c1e1: Waiting
+272cbe758287: Waiting
+881fc932939e: Waiting
+3623869d224d: Waiting
+e9820988621b: Waiting
+e5f8fe67c1e1: Waiting
+85b05bfd25bc: Waiting
+fbbe454312b9: Waiting
+96001c9779a1: Waiting
+5dc594671ddd: Waiting
+85b05bfd25bc: Waiting
+fbbe454312b9: Waiting
+96001c9779a1: Waiting
+5dc594671ddd: Waiting
+272cbe758287: Waiting
+881fc932939e: Waiting
+3623869d224d: Waiting
+e9820988621b: Waiting
+e5f8fe67c1e1: Waiting
+881fc932939e: Waiting
+3623869d224d: Waiting
+e9820988621b: Waiting
+e5f8fe67c1e1: Waiting
+85b05bfd25bc: Waiting
+fbbe454312b9: Waiting
+96001c9779a1: Waiting
+5dc594671ddd: Waiting
+272cbe758287: Waiting
+272cbe758287: Waiting
+881fc932939e: Waiting
+3623869d224d: Waiting
+e9820988621b: Waiting
+e5f8fe67c1e1: Waiting
+85b05bfd25bc: Waiting
+fbbe454312b9: Waiting
+96001c9779a1: Waiting
+5dc594671ddd: Waiting
+5dc594671ddd: Waiting
+272cbe758287: Waiting
+881fc932939e: Waiting
+3623869d224d: Waiting
+e9820988621b: Waiting
+e5f8fe67c1e1: Waiting
+85b05bfd25bc: Waiting
+fbbe454312b9: Waiting
+96001c9779a1: Waiting
+5dc594671ddd: Waiting
+272cbe758287: Waiting
+881fc932939e: Waiting
+3623869d224d: Waiting
+e9820988621b: Waiting
+e5f8fe67c1e1: Waiting
+85b05bfd25bc: Waiting
+fbbe454312b9: Waiting
+96001c9779a1: Waiting
+881fc932939e: Waiting
+3623869d224d: Waiting
+e9820988621b: Waiting
+e5f8fe67c1e1: Waiting
+85b05bfd25bc: Waiting
+fbbe454312b9: Waiting
+96001c9779a1: Waiting
+272cbe758287: Waiting
+272cbe758287: Waiting
+881fc932939e: Mounted from mohcinekh2003/monsite
+3623869d224d: Waiting
+e9820988621b: Mounted from mohcinekh2003/monsite
+e5f8fe67c1e1: Waiting
+85b05bfd25bc: Waiting
+fbbe454312b9: Waiting
+96001c9779a1: Waiting
+e5f8fe67c1e1: Waiting
+85b05bfd25bc: Waiting
+fbbe454312b9: Waiting
+96001c9779a1: Waiting
+272cbe758287: Waiting
+3623869d224d: Mounted from mohcinekh2003/monsite
+272cbe758287: Mounted from mohcinekh2003/monsite
+e5f8fe67c1e1: Waiting
+85b05bfd25bc: Waiting
+fbbe454312b9: Mounted from mohcinekh2003/monsite
+96001c9779a1: Mounted from mohcinekh2003/monsite
+e5f8fe67c1e1: Mounted from mohcinekh2003/monsite
+85b05bfd25bc: Mounted from mohcinekh2003/monsite
+5dc594671ddd: Pushed
+1.0: digest: sha256:61b0787e5494f269f9a64d4576e16b76ddfbdd9567131e8e089b01f3f78a2cd7 size: 2256
+
+[code=0, secondes=4.905]
+
+$ docker buildx imagetools inspect mohcinekh2003/nginx-perso:1.0
+Name:      docker.io/mohcinekh2003/nginx-perso:1.0
+MediaType: application/vnd.oci.image.manifest.v1+json
+Digest:    sha256:61b0787e5494f269f9a64d4576e16b76ddfbdd9567131e8e089b01f3f78a2cd7
+
+[code=0, secondes=1.682]
+
+$ docker rmi mohcinekh2003/nginx-perso:1.0
+Untagged: mohcinekh2003/nginx-perso:1.0
+
+[code=0, secondes=0.143]
+
+$ docker pull mohcinekh2003/nginx-perso:1.0
+1.0: Pulling from mohcinekh2003/nginx-perso
+Digest: sha256:61b0787e5494f269f9a64d4576e16b76ddfbdd9567131e8e089b01f3f78a2cd7
+Status: Downloaded newer image for mohcinekh2003/nginx-perso:1.0
+docker.io/mohcinekh2003/nginx-perso:1.0
+
+[code=0, secondes=1.558]
+
+$ docker image inspect mohcinekh2003/nginx-perso:1.0
+[
+    {
+        "Architecture": "amd64",
+        "Comment": "Page accueil personnalisee - TP DevOps",
+        "Config": {
+            "Cmd": [
+                "nginx",
+                "-g",
+                "daemon off;"
+            ],
+            "Entrypoint": [
+                "/docker-entrypoint.sh"
+            ],
+            "Env": [
+                "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "NGINX_VERSION=1.31.10",
+                "PKG_RELEASE=1",
+                "DYNPKG_RELEASE=1",
+                "NJS_VERSION=1.0.2",
+                "NJS_RELEASE=1",
+                "ACME_VERSION=0.4.2"
+            ],
+            "ExposedPorts": {
+                "80/tcp": {}
+            },
+            "Labels": {
+                "desktop.docker.io/ports.scheme": "v2",
+                "desktop.docker.io/ports/80/tcp": "127.0.0.1:18080",
+                "maintainer": "NGINX Docker Maintainers <docker-maint@nginx.com>"
+            },
+            "StopSignal": "SIGQUIT",
+            "WorkingDir": "/"
+        },
+        "Created": "2026-12-04T10:15:27.98530628Z",
+        "Descriptor": {
+            "digest": "sha256:61b0787e5494f269f9a64d4576e16b76ddfbdd9567131e8e089b01f3f78a2cd7",
+            "mediaType": "application/vnd.oci.image.manifest.v1+json",
+            "size": 2256
+        },
+        "Id": "sha256:61b0787e5494f269f9a64d4576e16b76ddfbdd9567131e8e089b01f3f78a2cd7",
+        "Identity": {
+            "Pull": [
+                {
+                    "Repository": "docker.io/mohcinekh2003/nginx-perso"
+                }
+            ]
+        },
+        "Metadata": {
+            "LastTagTime": "2026-12-17T20:32:18.186560143Z"
+        },
+        "Os": "linux",
+        "Parent": "sha256:7fc0fb4af7bf006aeb31aea88069976060f8f0a0a86b667126742cc17f4e31ae",
+        "RepoDigests": [
+            "nginx-perso@sha256:61b0787e5494f269f9a64d4576e16b76ddfbdd9567131e8e089b01f3f78a2cd7",
+            "mohcinekh2003/nginx-perso@sha256:61b0787e5494f269f9a64d4576e16b76ddfbdd9567131e8e089b01f3f78a2cd7"
+        ],
+        "RepoTags": [
+            "nginx-perso:1.0",
+            "mohcinekh2003/nginx-perso:1.0"
+        ],
+        "RootFS": {
+            "Layers": [
+                "sha256:75f1d9657d880da5f75298e8f40e9928bb6e260c50d26f97af196845307e3064",
+                "sha256:7b509fab0a065fedb23ce05f7e13da17d618cd87a43369709320acc99fab18d5",
+                "sha256:a9768a6be580eaee2aa274da0a8e713daf457138340a9e92c0cfd8e41951c982",
+                "sha256:03364f0306f99a8ce28c4b94edf74344ff27b8f56cec777cfd436d1d7019df1a",
+                "sha256:a0105343f02a013c3ba962fdf135e12060e0a6f64f1e723dc83cb5bb26671bd8",
+                "sha256:2077182dcb7653e28c1eef497ca1dc0d0bd9929ed505ee51b7bd5bf0f3b43e84",
+                "sha256:c08b37398206f1fc11859751b4eb455d4139944037d2520c39f23afa93075810",
+                "sha256:1a8a878700dfcf8e5d1908e2dee000304bf5ea2e8b8561a052f8cd62af3b81ed",
+                "sha256:b10ebfb998a264ff6fc73ec8fe5949a29fe3c16987c8d1db700a733844d509e4"
+            ],
+            "Type": "layers"
+        },
+        "Size": 28828489
+    }
+]
+
+[code=0, secondes=0.329]
+
+$ docker run -d -p 127.0.0.1::80 mohcinekh2003/nginx-perso:1.0
+465a1ade7437ac0b70c4c367fd51c4afa1e142157392286dae5b6fc3091cd998
+
+[code=0, secondes=0.862]
+
+$ docker port 465a1ade7437ac0b70c4c367fd51c4afa1e142157392286dae5b6fc3091cd998 80/tcp
+127.0.0.1:58449
+
+[code=0, secondes=0.123]
+
+$ docker rm -f 465a1ade7437ac0b70c4c367fd51c4afa1e142157392286dae5b6fc3091cd998
+465a1ade7437ac0b70c4c367fd51c4afa1e142157392286dae5b6fc3091cd998
+
+[code=0, secondes=0.978]

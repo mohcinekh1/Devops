@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-17",
+  "docker_id": "mohcinekh2003",
+  "images": [
+    {
+      "reference": "mohcinekh2003/monsite:1.0",
+      "digest": "sha256:c170561e3b5d91d21b8c94f70767492649e5d7235073b56741c4b7a8250b98a9",
+      "url": "https://hub.docker.com/r/mohcinekh2003/monsite",
+      "publication": "validee",
+      "telechargement": "valide",
+      "configuration_et_couches": "identiques",
+      "verification_http": {
+        "code_http": 200,
+        "contenu": "<!DOCTYPE html>\n<html lang=\"fr\">\n  <head><meta charset=\"utf-8\"><title>Mon site</title></head>\n  <body><h1>Mon premier Dockerfile</h1><p>Servi par nginx dans un conteneur.</p></body>\n</html>\n"
+      }
+    },
+    {
+      "reference": "mohcinekh2003/monapp:1.1",
+      "digest": "sha256:a6afa5019add2b7ea9768fbb9839e22408aa2cea91861123f4636e8f1adf2cbb",
+      "url": "https://hub.docker.com/r/mohcinekh2003/monapp",
+      "publication": "validee",
+      "telechargement": "valide",
+      "configuration_et_couches": "identiques",
+      "verification_http": {
+        "code_http": 200,
+        "contenu": "{\"message\":\"API des salles\",\"conteneur\":\"b04ce87014e3\"}"
+      }
+    },
+    {
+      "reference": "mohcinekh2003/nginx-perso:1.0",
+      "digest": "sha256:61b0787e5494f269f9a64d4576e16b76ddfbdd9567131e8e089b01f3f78a2cd7",
+      "url": "https://hub.docker.com/r/mohcinekh2003/nginx-perso",
+      "publication": "validee",
+      "telechargement": "valide",
+      "configuration_et_couches": "identiques",
+      "verification_http": {
+        "code_http": 200,
+        "contenu": "<!DOCTYPE html>\n<html lang=\"fr\">\n<head><meta charset=\"utf-8\"><title>TP Docker Hub</title></head>\n<body><h1>Bonjour depuis mon conteneur</h1><p>Page personnalisée pour le TP Docker Hub.</p></body>\n</html>\n"
+      }
+    }
+  ],
+  "statut": "valide"
+}

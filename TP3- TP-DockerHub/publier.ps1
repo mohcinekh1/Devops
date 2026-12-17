@@ -1,8 +1,10 @@
-param([Parameter(Mandatory=$true)][string]$DockerId)
+param([string]$DockerId = 'mohcinekh2003', [switch]$Connexion)
 $ErrorActionPreference = 'Stop'
 
-docker login -u $DockerId
-if ($LASTEXITCODE -ne 0) { throw 'Connexion Docker Hub échouée.' }
+if ($Connexion) {
+    docker login
+    if ($LASTEXITCODE -ne 0) { throw 'Connexion Docker Hub echouee.' }
+}
 
 $images = @(
     @{Source='monsite:1.0'; Cible="$DockerId/monsite:1.0"},

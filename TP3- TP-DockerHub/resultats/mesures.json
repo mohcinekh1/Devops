@@ -44,17 +44,30 @@
   },
   "http_18083": "<!DOCTYPE html>\n<html lang=\"fr\">\n<head><meta charset=\"utf-8\"><title>TP Docker Hub</title></head>\n<body><h1>Bonjour depuis mon conteneur</h1><p>Page personnalisée pour le TP Docker Hub.</p></body>\n</html>\n",
   "ex16": {
-    "statut": "attente_connexion",
-    "raison": "Aucun compte Docker Hub connecte au depart."
+    "statut": "valide",
+    "docker_id": "mohcinekh2003",
+    "date": "2026-12-17",
+    "connexion": "docker login avec validation du code dans le navigateur"
   },
   "ex19": {
-    "statut": "attente_binome",
-    "raison": "Identifiant et image du camarade non fournis."
+    "statut": "verification_solo_validee",
+    "binome": false,
+    "echange_avec_camarade": "non_effectue",
+    "detail": "Sans binome, les images du compte mohcinekh2003 ont ete retéléchargees et testees en HTTP 200."
   },
   "preparation_ex17": {
     "statut": "valide"
   },
   "ex20": {
     "statut": "valide"
+  },
+  "ex17": {
+    "statut": "valide",
+    "images": [
+      "mohcinekh2003/monsite:1.0",
+      "mohcinekh2003/monapp:1.1",
+      "mohcinekh2003/nginx-perso:1.0"
+    ],
+    "preuve": "publication.json"
   }
 }
