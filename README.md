@@ -6,7 +6,7 @@ Le dossier local est `HelloGit`. La branche principale reste `master`, comme dan
 
 | TP | Dossier | État |
 |---|---|---|
-| TP1 — Git | [TP1- TP-Git](TP1-%20TP-Git) | Git/GitHub validés ; projet Java compilé ; manipulations Eclipse à vérifier dans l’IDE |
+| TP1 — Git | [TP1- TP-Git](TP1-%20TP-Git) | Terminé : Git/GitHub et Java validés en ligne de commande, sans Eclipse |
 | TP2 — Dockerfile | [TP2- TP-Dockerfile](TP2-%20TP-Dockerfile) | Six exercices exécutés et validés |
 | TP3 — Docker Hub | [TP3- TP-DockerHub](TP3-%20TP-DockerHub) | Exercices locaux validés ; publication et échange en attente de connexion/identifiant |
 
@@ -34,7 +34,7 @@ Après connexion à son compte réel :
 
 ```powershell
 Set-Location 'TP3- TP-DockerHub'
-.\publier.ps1 -DockerId 'TON_IDENTIFIANT'
+.\publier.ps1 -DockerId 'mohcinekh2003'
 ```
 
 Le script publie `monsite:1.0`, `monapp:1.1` et `nginx-perso:1.0` sous le compte fourni. L’identifiant Docker Hub du camarade est aussi nécessaire pour l’exercice 19. Le compte GitHub n’est pas supposé identique au compte Docker Hub.

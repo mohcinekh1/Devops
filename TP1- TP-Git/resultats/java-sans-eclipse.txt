@@ -1,0 +1,9 @@
+Verification du 17 decembre 2026 - Java sans Eclipse
+
+.\TP1- TP-Git\HelloGit\lancer.ps1
+Sortie : Hello Git !
+.\TP1- TP-Git\HelloGit\lancer.ps1 -Classe TestGit
+Sortie : Hello Git !
+
+Compilation des deux classes avec javac --release 17.
+Les fichiers compiles sont ignores dans Build/classes.

@@ -21,7 +21,7 @@ La reprise des manipulations commence à la question 41. Les questions précéde
 | Modification distante | `index.html` modifié via l’API GitHub, puis récupéré par `git pull --ff-only` |
 | Second `pull` | `Already up to date.` |
 | Java | `HelloGit` et `TestGit`, package `ma.estem.git`, compilés et exécutés |
-| Eclipse | Fichiers de projet fournis ; interface graphique et installation du greffon EGit non exécutées |
+| Java sans Eclipse | Compilation et exécution avec le JDK, selon la consigne du 17 décembre 2026 |
 
 ## Partie 1 — Réponses aux questions
 
@@ -78,23 +78,26 @@ La reprise des manipulations commence à la question 41. Les questions précéde
 - Dans Git GUI, les zones de fichiers non sélectionnés, de fichiers sélectionnés, de différences et de message de commit correspondent au même index Git que la ligne de commande. La fenêtre graphique n’a pas été utilisée ; le graphe et les différences ont été consultés en CLI.
 - L’authentification a utilisé le gestionnaire d’identifiants Git existant. Aucun mot de passe ni jeton n’est ajouté au dépôt.
 
-## Partie 3 — Projet Java pour Eclipse
+## Partie 3 — Java sans Eclipse
 
-Le dossier [HelloGit](HelloGit) contient un projet Eclipse Java complet :
+Conformément à la consigne du 17 décembre 2026, cette partie est réalisée en ligne de commande avec le JDK. L’utilisation d’Eclipse et d’EGit ne fait plus partie du travail demandé.
 
-- `.project` : nom du projet, nature Java et constructeur Eclipse.
-- `.classpath` : dossier de sources, environnement Java et dossier de sortie.
-- `.settings/org.eclipse.jdt.core.prefs` : niveau de compilation Java 17.
-- `src/ma/estem/git/HelloGit.java` : méthode `main` affichant `Hello Git !`.
+Le dossier [HelloGit](HelloGit) contient :
+
+- `src/ma/estem/git/HelloGit.java` : classe dont la méthode `main` affiche `Hello Git !`.
 - `src/ma/estem/git/TestGit.java` : deuxième classe demandée par le sujet.
+- `lancer.ps1` : compilation des deux sources avec `javac --release 17`, puis exécution de la classe choisie.
 
-La compilation a été faite avec `javac 24.0.1`, en ciblant Java 17. Les deux classes ont été exécutées avec succès.
+Les deux exécutions ont été vérifiées avec succès. Les fichiers compilés sont créés dans `Build/classes`, qui reste ignoré par Git. Les anciens fichiers de configuration Eclipse ont été retirés du projet.
 
-Les fichiers non suivis apparaissent dans les changements non sélectionnés ; `add` les place dans les changements sélectionnés ; un commit les enregistre localement ; un push les publie. Le message se retrouve dans l’historique Git local et dans la liste des commits GitHub.
+Depuis le dossier `HelloGit` de ce TP :
 
-Aucune installation Eclipse n’a été trouvée aux emplacements contrôlés. L’import du projet, la configuration graphique d’EGit et les clics Team/Commit/Push restent à vérifier dans Eclipse ; ils ne sont pas présentés comme exécutés.
+```powershell
+.\lancer.ps1
+.\lancer.ps1 -Classe TestGit
+```
 
-Pour importer le projet : `File > Import > General > Existing Projects into Workspace`, puis choisir le dossier `HelloGit` de ce TP. Ajouter le dépôt racine du Bureau dans `Git Repositories`. Il ne faut pas créer un dépôt Git imbriqué dans le projet Java.
+Git gère les fichiers sources et les versions du projet. `git add` sélectionne les changements, `git commit` les enregistre localement et `git push` les publie dans le dépôt commun.
 
 ## Organisation finale
 
