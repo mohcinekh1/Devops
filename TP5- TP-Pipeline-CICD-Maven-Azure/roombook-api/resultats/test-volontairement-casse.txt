@@ -1,0 +1,11 @@
+-------------------------------------------------------------------------------
+Test set: ma.insea.roombook.ServiceReservationTest
+-------------------------------------------------------------------------------
+Tests run: 5, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.220 s <<< FAILURE! -- in ma.insea.roombook.ServiceReservationTest
+ma.insea.roombook.ServiceReservationTest.accepteDeuxCreneauxQuiSeSuivent -- Time elapsed: 0.034 s <<< ERROR!
+ma.insea.roombook.ReservationRefuseeException: Salle déjà réservée par Amine
+	at ma.insea.roombook.ServiceReservation.reserver(ServiceReservation.java:19)
+	at ma.insea.roombook.ServiceReservationTest.accepteDeuxCreneauxQuiSeSuivent(ServiceReservationTest.java:40)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)

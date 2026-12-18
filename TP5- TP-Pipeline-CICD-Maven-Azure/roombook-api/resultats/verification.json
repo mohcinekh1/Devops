@@ -1,0 +1,191 @@
+{
+  "date": "2026-12-18",
+  "commandes": [
+    {
+      "commande": "\"C:\\Program Files\\Java\\jdk-24\\bin\\java.exe\" -version",
+      "code": 0,
+      "attendu": true,
+      "secondes": 0.167
+    },
+    {
+      "commande": "C:\\Users\\user\\AppData\\Local\\Programs\\Maven\\apache-maven-3.9.9\\bin\\mvn.cmd -v",
+      "code": 0,
+      "attendu": true,
+      "secondes": 0.793
+    },
+    {
+      "commande": "C:\\Users\\user\\AppData\\Local\\Programs\\Maven\\apache-maven-3.9.9\\bin\\mvn.cmd -B -ntp dependency:tree",
+      "code": 0,
+      "attendu": true,
+      "secondes": 11.341
+    },
+    {
+      "commande": "C:\\Users\\user\\AppData\\Local\\Programs\\Maven\\apache-maven-3.9.9\\bin\\mvn.cmd -B -ntp clean verify",
+      "code": 0,
+      "attendu": true,
+      "secondes": 15.007
+    },
+    {
+      "commande": "java -jar target/roombook-api-1.0.0-SNAPSHOT.jar",
+      "code": 0,
+      "attendu": true,
+      "secondes": 0.371
+    },
+    {
+      "commande": "C:\\Users\\user\\AppData\\Local\\Programs\\Maven\\apache-maven-3.9.9\\bin\\mvn.cmd -B -ntp clean package",
+      "code": 1,
+      "attendu": true,
+      "secondes": 14.69
+    },
+    {
+      "commande": "C:\\Users\\user\\AppData\\Local\\Programs\\Maven\\apache-maven-3.9.9\\bin\\mvn.cmd -B -ntp clean verify",
+      "code": 0,
+      "attendu": true,
+      "secondes": 22.257
+    },
+    {
+      "commande": "C:\\Users\\user\\AppData\\Local\\Programs\\Maven\\apache-maven-3.9.9\\bin\\mvn.cmd -B -ntp wrapper:wrapper -Dmaven=3.9.9",
+      "code": 0,
+      "attendu": true,
+      "secondes": 9.191
+    },
+    {
+      "commande": "[projet]\\mvnw.cmd -v",
+      "code": 0,
+      "attendu": true,
+      "secondes": 7.809
+    },
+    {
+      "commande": "[projet]\\mvnw.cmd -B -ntp clean verify",
+      "code": 0,
+      "attendu": true,
+      "secondes": 20.799
+    },
+    {
+      "commande": "java -jar target/roombook-api-1.0.0-SNAPSHOT.jar",
+      "code": 0,
+      "attendu": true,
+      "secondes": 0.307
+    },
+    {
+      "commande": "C:\\Users\\user\\AppData\\Local\\Programs\\Maven\\apache-maven-3.9.9\\bin\\mvn.cmd -B -ntp dependency:tree",
+      "code": 0,
+      "attendu": true,
+      "secondes": 8.341
+    }
+  ],
+  "azure_devops": "non execute : application manuelle par utilisateur",
+  "dependances_junit_initiales": [
+    "org.apiguardian:apiguardian-api:jar:1.1.2:test",
+    "org.junit.jupiter:junit-jupiter-api:jar:5.10.2:test",
+    "org.junit.jupiter:junit-jupiter-engine:jar:5.10.2:test",
+    "org.junit.jupiter:junit-jupiter-params:jar:5.10.2:test",
+    "org.junit.jupiter:junit-jupiter:jar:5.10.2:test",
+    "org.junit.platform:junit-platform-commons:jar:1.10.2:test",
+    "org.junit.platform:junit-platform-engine:jar:1.10.2:test",
+    "org.opentest4j:opentest4j:jar:1.3.0:test"
+  ],
+  "tests_initiaux": {
+    "tests": 7,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "bug_volontaire": {
+    "tests": {
+      "tests": 7,
+      "failures": 0,
+      "errors": 1,
+      "skipped": 0
+    },
+    "test_en_erreur": "accepteDeuxCreneauxQuiSeSuivent",
+    "jar_produit": false,
+    "code_retabli": true
+  },
+  "tests_assertj": {
+    "tests": 8,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "couverture_avant_test_constructeur": {
+    "INSTRUCTION": {
+      "missed": 52,
+      "covered": 155,
+      "pourcentage": 74.88
+    },
+    "BRANCH": {
+      "missed": 5,
+      "covered": 17,
+      "pourcentage": 77.27
+    },
+    "LINE": {
+      "missed": 11,
+      "covered": 26,
+      "pourcentage": 70.27
+    },
+    "COMPLEXITY": {
+      "missed": 7,
+      "covered": 17,
+      "pourcentage": 70.83
+    },
+    "METHOD": {
+      "missed": 3,
+      "covered": 10,
+      "pourcentage": 76.92
+    },
+    "CLASS": {
+      "missed": 1,
+      "covered": 4,
+      "pourcentage": 80.0
+    }
+  },
+  "tests_finaux": {
+    "tests": 9,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "couverture_finale": {
+    "INSTRUCTION": {
+      "missed": 47,
+      "covered": 160,
+      "pourcentage": 77.29
+    },
+    "BRANCH": {
+      "missed": 4,
+      "covered": 18,
+      "pourcentage": 81.82
+    },
+    "LINE": {
+      "missed": 10,
+      "covered": 27,
+      "pourcentage": 72.97
+    },
+    "COMPLEXITY": {
+      "missed": 6,
+      "covered": 18,
+      "pourcentage": 75.0
+    },
+    "METHOD": {
+      "missed": 3,
+      "covered": 10,
+      "pourcentage": 76.92
+    },
+    "CLASS": {
+      "missed": 1,
+      "covered": 4,
+      "pourcentage": 80.0
+    }
+  },
+  "sortie_jar": "RoomBook 1.0.0-SNAPSHOT : 1 reservation(s) enregistree(s).",
+  "statut_local": "valide",
+  "fichiers_pipeline": {
+    "azure-pipelines.yml": "syntaxe YAML valide ; non execute dans Azure",
+    "pipelines\\azure-pipelines-v1.yml": "syntaxe YAML valide ; non execute dans Azure",
+    "pipelines\\azure-pipelines-v2.yml": "syntaxe YAML valide ; non execute dans Azure",
+    "pipelines\\azure-pipelines-v3.yml": "syntaxe YAML valide ; non execute dans Azure",
+    "pipelines\\azure-pipelines-v4.yml": "syntaxe YAML valide ; non execute dans Azure",
+    "pipelines\\azure-pipelines-v5-docker.yml": "syntaxe YAML valide ; non execute dans Azure"
+  }
+}
